@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "catalog_version": "2026.11.09",
-  "updated_at": "2026-11-09T15:08:58Z",
+  "catalog_version": "2026.11.16",
+  "updated_at": "2026-11-16T14:51:20Z",
   "uf": "PI",
   "estado": "Piauí",
   "lexml_slug": "piaui",
@@ -2367,7 +2367,7 @@
       "numero": "8964",
       "ano": "2026",
       "data": "2026-05-21",
-      "ementa": "Institui o Programa Estadual de Pagamento por Serviços Ambientais – PEPSA e regulamenta o disposto no inciso IX do art. 8º da Lei nº 6.140, de 06 de dezembro de 2011, que institui a Política Estadual sobre Mudança do Clima e Combate à Pobreza.",
+      "ementa": "Institui o Programa Estadual de Pagamento por Serviços Ambientais– PEPSA e regulamenta o disposto no inciso IX do art. 8º da Lei nº 6.140, de 06 de dezembro de 2011, que institui a Política Estadual sobre Mudança do Clima e Combate à Pobreza​.",
       "assuntos": [
         "14"
       ],
@@ -2417,7 +2417,7 @@
       "numero": "8961",
       "ano": "2026",
       "data": "2026-05-20",
-      "ementa": "Autoriza o Poder Executivo Estadual a proceder a cessão de uso de imóvel pertencente ao patrimônio público estadual para a Prefeitura Municipal de Caracol/PI, na forma e pelo prazo que especifica.",
+      "ementa": "Autoriza o Poder Executivo Estadual a proceder à cessão de uso de imóvel pertencente ao patrimônio público estadual para a Prefeitura Municipal de Caracol/PI, na forma e pelo prazo que especifica.",
       "assuntos": [],
       "url_oficial": "http://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2026/7010/sei_0024241335_lei_8961.pdf",
       "url_detalhe": "https://sapl.al.pi.leg.br/norma/7010",

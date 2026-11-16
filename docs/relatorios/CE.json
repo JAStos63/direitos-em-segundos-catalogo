@@ -2,15 +2,15 @@
   "uf": "CE",
   "estado": "Ceará",
   "strategy": "generic",
-  "started_at": "2026-11-09T13:57:12Z",
+  "started_at": "2026-11-16T13:40:48Z",
   "portal": "https://www2.al.ce.gov.br/legislativo/lei_ordinaria.htm",
   "curated_seed_count": 0,
-  "finished_at": "2026-11-09T14:04:15Z",
-  "collected_count": 5011,
+  "finished_at": "2026-11-16T13:48:01Z",
+  "collected_count": 5044,
   "seed_count": 0,
-  "final_count": 5011,
+  "final_count": 5044,
   "minimum_expected": 100,
   "status": "atualizado",
-  "direct_html_count": 3155,
-  "external_document_count": 1856
+  "direct_html_count": 3173,
+  "external_document_count": 1871
 }

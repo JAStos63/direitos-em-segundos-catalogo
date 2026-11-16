@@ -2,15 +2,15 @@
   "uf": "RN",
   "estado": "Rio Grande do Norte",
   "strategy": "generic",
-  "started_at": "2026-11-09T15:09:17Z",
+  "started_at": "2026-11-16T14:51:40Z",
   "portal": "https://www.al.rn.leg.br/legislacao",
   "curated_seed_count": 0,
-  "finished_at": "2026-11-09T15:14:40Z",
-  "collected_count": 3716,
+  "finished_at": "2026-11-16T14:55:43Z",
+  "collected_count": 3714,
   "seed_count": 0,
-  "final_count": 3716,
+  "final_count": 3714,
   "minimum_expected": 50,
   "status": "atualizado",
-  "direct_html_count": 10,
-  "external_document_count": 3706
+  "direct_html_count": 4,
+  "external_document_count": 3710
 }

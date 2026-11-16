@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "catalog_version": "2026.11.09",
-  "updated_at": "2026-11-09T14:45:27Z",
+  "catalog_version": "2026.11.16",
+  "updated_at": "2026-11-16T14:29:22Z",
   "uf": "PB",
   "estado": "Paraíba",
   "lexml_slug": "paraiba",
@@ -20,11 +20,11 @@
       "assuntos": [
         "73"
       ],
-      "url_oficial": "https://sapl.al.pb.leg.br/norma/19242",
+      "url_oficial": "http://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2026/19242/14747.pdf",
       "url_detalhe": "https://sapl.al.pb.leg.br/norma/19242",
       "url_lexml": "",
-      "texto_direto": true,
-      "documento_externo": false,
+      "texto_direto": false,
+      "documento_externo": true,
       "fonte_catalogo": "SAPL OpenAPI"
     },
     {
@@ -38,11 +38,11 @@
       "assuntos": [
         "74"
       ],
-      "url_oficial": "https://sapl.al.pb.leg.br/norma/19236",
+      "url_oficial": "http://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2026/19236/14746.pdf",
       "url_detalhe": "https://sapl.al.pb.leg.br/norma/19236",
       "url_lexml": "",
-      "texto_direto": true,
-      "documento_externo": false,
+      "texto_direto": false,
+      "documento_externo": true,
       "fonte_catalogo": "SAPL OpenAPI"
     },
     {
@@ -57,11 +57,11 @@
         "13",
         "43"
       ],
-      "url_oficial": "https://sapl.al.pb.leg.br/norma/19235",
+      "url_oficial": "http://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2026/19235/14745.pdf",
       "url_detalhe": "https://sapl.al.pb.leg.br/norma/19235",
       "url_lexml": "",
-      "texto_direto": true,
-      "documento_externo": false,
+      "texto_direto": false,
+      "documento_externo": true,
       "fonte_catalogo": "SAPL OpenAPI"
     },
     {
@@ -76,11 +76,11 @@
         "50",
         "30"
       ],
-      "url_oficial": "https://sapl.al.pb.leg.br/norma/19234",
+      "url_oficial": "http://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2026/19234/14744.pdf",
       "url_detalhe": "https://sapl.al.pb.leg.br/norma/19234",
       "url_lexml": "",
-      "texto_direto": true,
-      "documento_externo": false,
+      "texto_direto": false,
+      "documento_externo": true,
       "fonte_catalogo": "SAPL OpenAPI"
     },
     {
@@ -95,11 +95,11 @@
         "15",
         "43"
       ],
-      "url_oficial": "https://sapl.al.pb.leg.br/norma/19233",
+      "url_oficial": "http://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2026/19233/14743.pdf",
       "url_detalhe": "https://sapl.al.pb.leg.br/norma/19233",
       "url_lexml": "",
-      "texto_direto": true,
-      "documento_externo": false,
+      "texto_direto": false,
+      "documento_externo": true,
       "fonte_catalogo": "SAPL OpenAPI"
     },
     {
@@ -115,11 +115,11 @@
         "71",
         "72"
       ],
-      "url_oficial": "https://sapl.al.pb.leg.br/norma/19232",
+      "url_oficial": "http://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2026/19232/14742.pdf",
       "url_detalhe": "https://sapl.al.pb.leg.br/norma/19232",
       "url_lexml": "",
-      "texto_direto": true,
-      "documento_externo": false,
+      "texto_direto": false,
+      "documento_externo": true,
       "fonte_catalogo": "SAPL OpenAPI"
     },
     {
@@ -133,11 +133,11 @@
       "assuntos": [
         "43"
       ],
-      "url_oficial": "https://sapl.al.pb.leg.br/norma/19231",
+      "url_oficial": "http://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2026/19231/14741.pdf",
       "url_detalhe": "https://sapl.al.pb.leg.br/norma/19231",
       "url_lexml": "",
-      "texto_direto": true,
-      "documento_externo": false,
+      "texto_direto": false,
+      "documento_externo": true,
       "fonte_catalogo": "SAPL OpenAPI"
     },
     {
@@ -152,11 +152,11 @@
         "43",
         "72"
       ],
-      "url_oficial": "https://sapl.al.pb.leg.br/norma/19230",
+      "url_oficial": "http://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2026/19230/14740.pdf",
       "url_detalhe": "https://sapl.al.pb.leg.br/norma/19230",
       "url_lexml": "",
-      "texto_direto": true,
-      "documento_externo": false,
+      "texto_direto": false,
+      "documento_externo": true,
       "fonte_catalogo": "SAPL OpenAPI"
     },
     {
@@ -170,11 +170,11 @@
       "assuntos": [
         "65"
       ],
-      "url_oficial": "https://sapl.al.pb.leg.br/norma/19229",
+      "url_oficial": "http://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2026/19229/14739.pdf",
       "url_detalhe": "https://sapl.al.pb.leg.br/norma/19229",
       "url_lexml": "",
-      "texto_direto": true,
-      "documento_externo": false,
+      "texto_direto": false,
+      "documento_externo": true,
       "fonte_catalogo": "SAPL OpenAPI"
     },
     {
@@ -244,7 +244,7 @@
       "numero": "14735",
       "ano": "2026",
       "data": "2026-10-07",
-      "ementa": "Institui a Cartilha Digital de Direitos do Consumidor, com informações simplifi cadas e de fácil acesso sobre garantias e deveres nas relações de consumo no Estado da Paraíba.",
+      "ementa": "Institui a Cartilha Digital de Direitos do Consumidor, com informações simplificadas e de fácil acesso sobre garantias e deveres nas relações de consumo no Estado da Paraíba.",
       "assuntos": [
         "35"
       ],
@@ -106603,7 +106603,7 @@
         "50",
         "1"
       ],
-      "url_oficial": "http://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2011/9850/9850_texto_integral.pdf",
+      "url_oficial": "http://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2011/9850/9350.pdf",
       "url_detalhe": "https://sapl.al.pb.leg.br/norma/9850",
       "url_lexml": "",
       "texto_direto": false,
@@ -151532,6 +151532,24 @@
       "fonte_catalogo": "SAPL OpenAPI"
     },
     {
+      "id": "sapl-pb-6860",
+      "titulo": "Lei Complementar nº 7069/2002",
+      "tipo": "Lei Complementar",
+      "numero": "7069",
+      "ano": "2002",
+      "data": "2002-04-12",
+      "ementa": "INSTITUI O SISTEMA ESTADUAL DE VIGILÂNCIA SANITÁRIA DA PARAÍBA - SEVISA-PB, CRIA A AGÊNCIA ESTADUAL DE VIGILÂNCIA SANITÁRIA DA PARAÍBA - AGEVISA, E DÁ OUTRAS PROVIDÊNCIAS.",
+      "assuntos": [
+        "1"
+      ],
+      "url_oficial": "http://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2002/6860/6860_texto_integral.pdf",
+      "url_detalhe": "https://sapl.al.pb.leg.br/norma/6860",
+      "url_lexml": "",
+      "texto_direto": false,
+      "documento_externo": true,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
       "id": "sapl-pb-8265",
       "titulo": "Lei Ordinária nº 7069/2002",
       "tipo": "Lei Ordinária",
@@ -151545,24 +151563,6 @@
       ],
       "url_oficial": "http://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2002/8265/8265_texto_integral.pdf",
       "url_detalhe": "https://sapl.al.pb.leg.br/norma/8265",
-      "url_lexml": "",
-      "texto_direto": false,
-      "documento_externo": true,
-      "fonte_catalogo": "SAPL OpenAPI"
-    },
-    {
-      "id": "sapl-pb-6860",
-      "titulo": "Lei Complementar nº 7069/2002",
-      "tipo": "Lei Complementar",
-      "numero": "7069",
-      "ano": "2002",
-      "data": "2002-04-12",
-      "ementa": "INSTITUI O SISTEMA ESTADUAL DE VIGILÂNCIA SANITÁRIA DA PARAÍBA - SEVISA-PB, CRIA A AGÊNCIA ESTADUAL DE VIGILÂNCIA SANITÁRIA DA PARAÍBA - AGEVISA, E DÁ OUTRAS PROVIDÊNCIAS.",
-      "assuntos": [
-        "1"
-      ],
-      "url_oficial": "http://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2002/6860/6860_texto_integral.pdf",
-      "url_detalhe": "https://sapl.al.pb.leg.br/norma/6860",
       "url_lexml": "",
       "texto_direto": false,
       "documento_externo": true,

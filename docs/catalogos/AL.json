@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "catalog_version": "2026.11.09",
-  "updated_at": "2026-11-09T13:52:37Z",
+  "catalog_version": "2026.11.16",
+  "updated_at": "2026-11-16T13:37:24Z",
   "uf": "AL",
   "estado": "Alagoas",
   "lexml_slug": "alagoas",
@@ -9,6 +9,67 @@
   "status": "atualizado",
   "minimum_expected": 100,
   "normas": [
+    {
+      "id": "sapl-al-4117",
+      "titulo": "LEI ORDINARIA nº 10092/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "10092",
+      "ano": "2026",
+      "data": "2026-11-10",
+      "ementa": "DISPÕE SOBRE O REAJUSTE DA REMUNERAÇÃO DOS SERVIDORES ATIVOS, INATIVOS E DOS PENSIONISTAS DO MINISTÉRIO PÚBLICO DO ESTADO DE ALAGOAS.",
+      "assuntos": [
+        "10"
+      ],
+      "url_oficial": "https://sapl.al.al.leg.br/norma/4117",
+      "url_detalhe": "https://sapl.al.al.leg.br/norma/4117",
+      "url_lexml": "",
+      "texto_direto": true,
+      "documento_externo": false,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-al-4116",
+      "titulo": "LEI ORDINARIA nº 10091/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "10091",
+      "ano": "2026",
+      "data": "2026-11-10",
+      "ementa": "ALTERA A LEI ESTADUAL N° 5.077, DE 12 DE JUNHO DE 1989, QUE DISPÕE SOBRE AS NORMAS RELATIVAS AOS TRIBUTOS DE COMPETÊNCIA DO ESTADO.",
+      "assuntos": [
+        "10",
+        "ALTERA A LEI ESTADUAL N° 5.077",
+        "DE 12 DE JUNHO DE 1989",
+        "QUE DISPÕE SOBRE AS NORMAS RELATIVAS AOS TRIBUTOS DE COMPETÊNCIA DO ESTADO."
+      ],
+      "url_oficial": "https://sapl.al.al.leg.br/norma/4116",
+      "url_detalhe": "https://sapl.al.al.leg.br/norma/4116",
+      "url_lexml": "",
+      "texto_direto": true,
+      "documento_externo": false,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-al-4115",
+      "titulo": "LEI ORDINARIA nº 10090/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "10090",
+      "ano": "2026",
+      "data": "2026-11-03",
+      "ementa": "ALTERA A LEI ESTADUAL Nº 9.796, DE 12 DE JANEIRO DE 2026, QUE ESTIMA A RECEITA E FIXA A DESPESA DO ESTADO DE ALAGOAS PARA O EXERCÍCIO DE 2026, E DÁ OUTRAS PROVIDÊNCIAS.",
+      "assuntos": [
+        "10",
+        "ALTERA A LEI ESTADUAL Nº 9.796",
+        "DE 12 DE JANEIRO DE 2026",
+        "QUE ESTIMA A RECEITA E FIXA A DESPESA DO ESTADO DE ALAGOAS PARA O EXERCÍCIO DE 2026",
+        "E DÁ OUTRAS PROVIDÊNCIAS."
+      ],
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4115/lei_no_10.090_de_3_de_novembro_de_2026.pdf",
+      "url_detalhe": "https://sapl.al.al.leg.br/norma/4115",
+      "url_lexml": "",
+      "texto_direto": false,
+      "documento_externo": true,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
     {
       "id": "sapl-al-4093",
       "titulo": "LEI ORDINARIA nº 10089/2026",
@@ -22,11 +83,11 @@
         "DISPÕE SOBRE A AUTORIZAÇÃO DO ESPAÇO SALA DO AFETO (CALM ZONE) PARA ACOLHER CRIANÇAS",
         "ADOLESCENTES E ADULTOS AUTISTAS NO ÂMBITO DO ESTADO DE ALAGOAS."
       ],
-      "url_oficial": "https://sapl.al.al.leg.br/norma/4093",
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4093/lei_no_10.089_de_21_de_outubro_de_2026.pdf",
       "url_detalhe": "https://sapl.al.al.leg.br/norma/4093",
       "url_lexml": "",
-      "texto_direto": true,
-      "documento_externo": false,
+      "texto_direto": false,
+      "documento_externo": true,
       "fonte_catalogo": "SAPL OpenAPI"
     },
     {
@@ -41,11 +102,11 @@
         "10",
         "CONCEDE O TÍTULO DE CIDADÃO HONORÁRIO AO DR. FELINI DE OLIVEIRA WANDERLEY."
       ],
-      "url_oficial": "https://sapl.al.al.leg.br/norma/4092",
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4092/lei_no_10.088_de_21_de_outubro_de_2026.pdf",
       "url_detalhe": "https://sapl.al.al.leg.br/norma/4092",
       "url_lexml": "",
-      "texto_direto": true,
-      "documento_externo": false,
+      "texto_direto": false,
+      "documento_externo": true,
       "fonte_catalogo": "SAPL OpenAPI"
     },
     {
@@ -63,11 +124,11 @@
         "PELOS SERVIÇOS ESTADUAIS DE EMERGÊNCIA NO ÂMBITO DO ESTADO DE ALAGOAS",
         "E DÁ OUTRAS PROVIDÊNCIAS."
       ],
-      "url_oficial": "https://sapl.al.al.leg.br/norma/4091",
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4091/lei_no_10.087_de_21_de_outubro_de_2026.pdf",
       "url_detalhe": "https://sapl.al.al.leg.br/norma/4091",
       "url_lexml": "",
-      "texto_direto": true,
-      "documento_externo": false,
+      "texto_direto": false,
+      "documento_externo": true,
       "fonte_catalogo": "SAPL OpenAPI"
     },
     {
@@ -82,11 +143,11 @@
         "10",
         "DISPÕE SOBRE DIRETRIZES DE INCENTIVO À INCLUSÃO DIGITAL NA ÁREA RURAL DO ESTADO DE ALAGOAS"
       ],
-      "url_oficial": "https://sapl.al.al.leg.br/norma/4090",
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4090/lei_no_10.086_de_21_de_outubro_de_2026.pdf",
       "url_detalhe": "https://sapl.al.al.leg.br/norma/4090",
       "url_lexml": "",
-      "texto_direto": true,
-      "documento_externo": false,
+      "texto_direto": false,
+      "documento_externo": true,
       "fonte_catalogo": "SAPL OpenAPI"
     },
     {
@@ -101,11 +162,11 @@
         "10",
         "CONCEDE TÍTULO DE CIDADÃO HONORÁRIO DO ESTADO DE ALAGOAS AO PASTOR MARCELO DE OLIVEIRA E SILVA."
       ],
-      "url_oficial": "https://sapl.al.al.leg.br/norma/4089",
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4089/lei_no_10.085_de_21_de_outubro_de_2026.pdf",
       "url_detalhe": "https://sapl.al.al.leg.br/norma/4089",
       "url_lexml": "",
-      "texto_direto": true,
-      "documento_externo": false,
+      "texto_direto": false,
+      "documento_externo": true,
       "fonte_catalogo": "SAPL OpenAPI"
     },
     {
@@ -121,11 +182,11 @@
         "INSTITUI O FUNDO ESTADUAL PARA MEDICAMENTOS ESPECIAIS (FEME) NO ESTADO DE ALAGOAS",
         "DESTINADO Á AQUISIÇÃO E DISTRIBUIÇÃO DE MEDICAMENTOS DE ALTO CUSTO E TRATAMENTOS ESPECIAIS NO ÂMBITO DO SISTEMA ÚNICO DE SAÚDE (SUS)."
       ],
-      "url_oficial": "https://sapl.al.al.leg.br/norma/4088",
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4088/lei_no_10.084_de_21_de_outubro_de_2026.pdf",
       "url_detalhe": "https://sapl.al.al.leg.br/norma/4088",
       "url_lexml": "",
-      "texto_direto": true,
-      "documento_externo": false,
+      "texto_direto": false,
+      "documento_externo": true,
       "fonte_catalogo": "SAPL OpenAPI"
     },
     {
@@ -140,11 +201,11 @@
         "10",
         "CRIA O PROTOCOLO DE COMBATE Á MANIPULAÇÃO ABUSIVA DE PREÇOS - PRICE GOUGING - EM SITUAÇÕES DE CALAMIDADE PÚBLICA E EVENTOS PROVENIENTES DE DESASTRES DE ORIGEM CLIMÁTICA NO ESTADO DE ALAGOAS E DÁ OUTRAS PROVIDÊNCIAS."
       ],
-      "url_oficial": "https://sapl.al.al.leg.br/norma/4087",
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4087/lei_no_10.083_de_21_de_outubro_de_2026.pdf",
       "url_detalhe": "https://sapl.al.al.leg.br/norma/4087",
       "url_lexml": "",
-      "texto_direto": true,
-      "documento_externo": false,
+      "texto_direto": false,
+      "documento_externo": true,
       "fonte_catalogo": "SAPL OpenAPI"
     },
     {
@@ -161,11 +222,11 @@
         "CELEBRADA NOS MUNICÍPIOS SITUADOS ÀS MARGENS DO RIO SÃO FRANCISCO",
         "E DÁ OUTRAS PROVIDÊNCIAS."
       ],
-      "url_oficial": "https://sapl.al.al.leg.br/norma/4086",
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4086/lei_no_10.082_de_21_de_outubro_de_2026.pdf",
       "url_detalhe": "https://sapl.al.al.leg.br/norma/4086",
       "url_lexml": "",
-      "texto_direto": true,
-      "documento_externo": false,
+      "texto_direto": false,
+      "documento_externo": true,
       "fonte_catalogo": "SAPL OpenAPI"
     },
     {
@@ -180,11 +241,11 @@
         "10",
         "CONCEDE O TÍTULO DE CIDADÃO HONORÁRIO DO ESTADO DE ALAGOAS AO ILUSTRÍSSIMO SR. ROGÉRIO PORTUGAL BACELLAR."
       ],
-      "url_oficial": "https://sapl.al.al.leg.br/norma/4085",
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4085/lei_no_10.081_de_21_de_outubro_de_2026.pdf",
       "url_detalhe": "https://sapl.al.al.leg.br/norma/4085",
       "url_lexml": "",
-      "texto_direto": true,
-      "documento_externo": false,
+      "texto_direto": false,
+      "documento_externo": true,
       "fonte_catalogo": "SAPL OpenAPI"
     },
     {
@@ -201,11 +262,11 @@
         "À DESSEDENTAÇÃO ANIMAL E À PRODUÇÃO AGRÍCOLA EM IMÓVEIS RURAIS DE PEQUENO PORTE NO ESTADO DE ALAGOAS",
         "NA FORMA QUE ESPECIFICA."
       ],
-      "url_oficial": "https://sapl.al.al.leg.br/norma/4084",
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4084/lei_no_10.080_de_21_de_outubro_de_2026.pdf",
       "url_detalhe": "https://sapl.al.al.leg.br/norma/4084",
       "url_lexml": "",
-      "texto_direto": true,
-      "documento_externo": false,
+      "texto_direto": false,
+      "documento_externo": true,
       "fonte_catalogo": "SAPL OpenAPI"
     },
     {
@@ -221,11 +282,11 @@
         "RECONHECE COMO PATRIMÔNIO HISTÓRICO E CULTURAL DE NATUREZA IMATERIAL DO ESTADO DE ALAGOAS A FESTA DE NOSSA SENHORA DA IMACULADA CONCEIÇÃO",
         "REALIZADA NO MUNICÍPIO DE SÃO LUÍS DO QUITUNDE."
       ],
-      "url_oficial": "https://sapl.al.al.leg.br/norma/4083",
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4083/lei_no_10.079_de_21_de_outubro_de_2026.pdf",
       "url_detalhe": "https://sapl.al.al.leg.br/norma/4083",
       "url_lexml": "",
-      "texto_direto": true,
-      "documento_externo": false,
+      "texto_direto": false,
+      "documento_externo": true,
       "fonte_catalogo": "SAPL OpenAPI"
     },
     {
@@ -240,11 +301,11 @@
         "10",
         "CONCEDE TÍTULO DE CIDADÃO HONORÁRIO DO ESTADO DE ALAGOAS AO SENHOR AARÃO JOSÉ DA SILVA."
       ],
-      "url_oficial": "https://sapl.al.al.leg.br/norma/4082",
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4082/lei_no_10.078_de_21_de_outubro_de_2026.pdf",
       "url_detalhe": "https://sapl.al.al.leg.br/norma/4082",
       "url_lexml": "",
-      "texto_direto": true,
-      "documento_externo": false,
+      "texto_direto": false,
+      "documento_externo": true,
       "fonte_catalogo": "SAPL OpenAPI"
     },
     {
@@ -260,11 +321,11 @@
         "DENOMINA \"RODOVIA BENEDITO DE LIRA\" O TRECHO DA RODOVIA AL-485 QUE LIGA O MUNICÍPIO DE SÃO SEBASTIÃO AO MUNICÍPIO DE FEIRA GRANDE",
         "NO ESTADO DE ALAGOAS"
       ],
-      "url_oficial": "https://sapl.al.al.leg.br/norma/4081",
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4081/lei_no_10.077_de_21_de_outubro_de_2026.pdf",
       "url_detalhe": "https://sapl.al.al.leg.br/norma/4081",
       "url_lexml": "",
-      "texto_direto": true,
-      "documento_externo": false,
+      "texto_direto": false,
+      "documento_externo": true,
       "fonte_catalogo": "SAPL OpenAPI"
     },
     {
@@ -279,11 +340,11 @@
         "10",
         "CONCEDE TÍTULO DE CIDADÃO HONORÁRIO DO ESTADO DE ALAGOAS À SENHORA JANAÍNA CAMPOS DE CARVALHO BEDRAN."
       ],
-      "url_oficial": "https://sapl.al.al.leg.br/norma/4080",
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4080/lei_no_10.076_de_21_de_outubro_de_2026.pdf",
       "url_detalhe": "https://sapl.al.al.leg.br/norma/4080",
       "url_lexml": "",
-      "texto_direto": true,
-      "documento_externo": false,
+      "texto_direto": false,
+      "documento_externo": true,
       "fonte_catalogo": "SAPL OpenAPI"
     },
     {
@@ -298,11 +359,11 @@
         "10",
         "RECONHECE COMO PATRIMÔNIO CULTURAL E BEM IMATERIAL DO ESTADO DE ALAGOAS AS FESTIVIDADES DO NATAL DE SÃO JOSÉ DA TAPERA."
       ],
-      "url_oficial": "https://sapl.al.al.leg.br/norma/4079",
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4079/lei_no_10.075_de_21_de_outubro_de_2026.pdf",
       "url_detalhe": "https://sapl.al.al.leg.br/norma/4079",
       "url_lexml": "",
-      "texto_direto": true,
-      "documento_externo": false,
+      "texto_direto": false,
+      "documento_externo": true,
       "fonte_catalogo": "SAPL OpenAPI"
     },
     {
@@ -317,11 +378,11 @@
         "10",
         "PROÍBE A PESSOA JURÍDICA QUE TENHA SIDO CONDENADA PELA PRÁTICA DE TRABALHO ANÁLOGO À ESCRAVIDÃO DE CONTRATAR COM A ADMINISTRAÇÃO PÚBLICA ESTADUAL."
       ],
-      "url_oficial": "https://sapl.al.al.leg.br/norma/4094",
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4094/lei_no_10.074_de_21_de_outubro_de_2026.pdf",
       "url_detalhe": "https://sapl.al.al.leg.br/norma/4094",
       "url_lexml": "",
-      "texto_direto": true,
-      "documento_externo": false,
+      "texto_direto": false,
+      "documento_externo": true,
       "fonte_catalogo": "SAPL OpenAPI"
     },
     {
@@ -338,11 +399,11 @@
         "NO ÂMBITO DO ESTADO DE ALAGOAS",
         "E DÁ OUTRAS PROVIDÊNCIAS."
       ],
-      "url_oficial": "https://sapl.al.al.leg.br/norma/4099",
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4099/lei_no_10.073_de_21_de_outubro_de_2026.pdf",
       "url_detalhe": "https://sapl.al.al.leg.br/norma/4099",
       "url_lexml": "",
-      "texto_direto": true,
-      "documento_externo": false,
+      "texto_direto": false,
+      "documento_externo": true,
       "fonte_catalogo": "SAPL OpenAPI"
     },
     {
@@ -360,11 +421,11 @@
         "NO ÂMBITO DO ESTADO DE ALAGOAS",
         "E DÁ OUTRAS PROVIDÊNCIAS."
       ],
-      "url_oficial": "https://sapl.al.al.leg.br/norma/4095",
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4095/lei_no_10.072_de_21_de_outubro_de_2026.pdf",
       "url_detalhe": "https://sapl.al.al.leg.br/norma/4095",
       "url_lexml": "",
-      "texto_direto": true,
-      "documento_externo": false,
+      "texto_direto": false,
+      "documento_externo": true,
       "fonte_catalogo": "SAPL OpenAPI"
     },
     {
@@ -380,11 +441,11 @@
         "DISPÕE SOBRE A PARTICIPAÇÃO VINCULANTE DA COMUNIDADE ESCOLAR NA ADOÇÃO DE REGIMES DE PROGRESSÃO ESCOLAR NO SISTEMA ESTADUAL DE ENSINO DE ALAGOAS E VEDA SUA IMPLANTAÇÃO SEM DELIBERAÇÃO FAVORÁVEL DO CONSELHO ESCOLAR",
         "E DÁ OUTRAS PROVIDÊNCIAS."
       ],
-      "url_oficial": "https://sapl.al.al.leg.br/norma/4100",
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4100/lei_no_10.071_de_21_de_outubro_de_2026.pdf",
       "url_detalhe": "https://sapl.al.al.leg.br/norma/4100",
       "url_lexml": "",
-      "texto_direto": true,
-      "documento_externo": false,
+      "texto_direto": false,
+      "documento_externo": true,
       "fonte_catalogo": "SAPL OpenAPI"
     },
     {
@@ -399,11 +460,11 @@
         "10",
         "INSTITUI O PISO SALARIAL DOS FARMACÊUTICOS HOSPITALARES DA REDE ESTADUAL DE SAÚDE DE ALAGOAS E DÁ OUTRAS PROVIDÊNCIAS."
       ],
-      "url_oficial": "https://sapl.al.al.leg.br/norma/4096",
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4096/lei_no_10.070_de_21_de_outubro_de_2026.pdf",
       "url_detalhe": "https://sapl.al.al.leg.br/norma/4096",
       "url_lexml": "",
-      "texto_direto": true,
-      "documento_externo": false,
+      "texto_direto": false,
+      "documento_externo": true,
       "fonte_catalogo": "SAPL OpenAPI"
     },
     {
@@ -418,11 +479,11 @@
         "10",
         "CONCEDE TÍTULO DE CIDADÃO HONORÁRIO DO ESTADO DE ALAGOAS AO SR. ADOLFO BROL."
       ],
-      "url_oficial": "https://sapl.al.al.leg.br/norma/4097",
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4097/lei_no_10.069_de_21_de_outubro_de_2026.pdf",
       "url_detalhe": "https://sapl.al.al.leg.br/norma/4097",
       "url_lexml": "",
-      "texto_direto": true,
-      "documento_externo": false,
+      "texto_direto": false,
+      "documento_externo": true,
       "fonte_catalogo": "SAPL OpenAPI"
     },
     {
@@ -440,11 +501,11 @@
         "NO MUNICÍPIO DE PALMEIRA DOS ÍNDIOS NO CALENDÁRIO OFICIAL DO ESTADO DE ALAGOAS",
         "E DÁ OUTRAS PROVIDÊNCIAS."
       ],
-      "url_oficial": "https://sapl.al.al.leg.br/norma/4098",
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4098/lei_no_10.068_de_21_de_outubro_de_2026.pdf",
       "url_detalhe": "https://sapl.al.al.leg.br/norma/4098",
       "url_lexml": "",
-      "texto_direto": true,
-      "documento_externo": false,
+      "texto_direto": false,
+      "documento_externo": true,
       "fonte_catalogo": "SAPL OpenAPI"
     },
     {
@@ -459,11 +520,11 @@
         "10",
         "CONSIDERA DE UTILIDADE PÚBLICA ESTADUAL A ASSOCIAÇÃO DE PROTEÇÃO E VALORIZAÇÃO DA VIDA ANIMAL."
       ],
-      "url_oficial": "https://sapl.al.al.leg.br/norma/4101",
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4101/lei_no_10.067_de_21_de_outubro_de_2026.pdf",
       "url_detalhe": "https://sapl.al.al.leg.br/norma/4101",
       "url_lexml": "",
-      "texto_direto": true,
-      "documento_externo": false,
+      "texto_direto": false,
+      "documento_externo": true,
       "fonte_catalogo": "SAPL OpenAPI"
     },
     {
@@ -479,7 +540,7 @@
         "REESTRUTURA A AGÊNCIA REGULADORA DE SERVIÇOS PÚBLICOS DO ESTADO DE ALAGOAS - ARSAL",
         "PARA APRIMORAR SUA GOVERNANÇA REGULATÓRIA."
       ],
-      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4102/lei_no_10.066_de_14.10.2026_-_alteracao_da_arsal.pdf",
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4102/lei_no_10.066_de_14_de_outubro_de_2026_.pdf",
       "url_detalhe": "https://sapl.al.al.leg.br/norma/4102",
       "url_lexml": "",
       "texto_direto": false,
