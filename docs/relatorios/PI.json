@@ -2,15 +2,15 @@
   "uf": "PI",
   "estado": "Piauí",
   "strategy": "sapl",
-  "started_at": "2026-11-16T14:49:04Z",
+  "started_at": "2026-11-23T17:13:09Z",
   "portal": "https://sapl.al.pi.leg.br/norma/pesquisar",
   "curated_seed_count": 0,
-  "finished_at": "2026-11-16T14:51:20Z",
-  "collected_count": 6039,
+  "finished_at": "2026-11-23T17:14:41Z",
+  "collected_count": 6040,
   "seed_count": 0,
-  "final_count": 6039,
+  "final_count": 6040,
   "minimum_expected": 100,
   "status": "atualizado",
   "direct_html_count": 133,
-  "external_document_count": 5906
+  "external_document_count": 5907
 }

@@ -2,15 +2,15 @@
   "uf": "AM",
   "estado": "Amazonas",
   "strategy": "sapl",
-  "started_at": "2026-11-16T13:37:24Z",
+  "started_at": "2026-11-23T15:56:47Z",
   "portal": "https://sapl.al.am.leg.br/norma/pesquisar",
   "curated_seed_count": 0,
-  "finished_at": "2026-11-16T13:45:51Z",
-  "collected_count": 11179,
+  "finished_at": "2026-11-23T16:04:54Z",
+  "collected_count": 11180,
   "seed_count": 0,
-  "final_count": 11179,
+  "final_count": 11180,
   "minimum_expected": 100,
   "status": "atualizado",
-  "direct_html_count": 3293,
-  "external_document_count": 7886
+  "direct_html_count": 3289,
+  "external_document_count": 7891
 }

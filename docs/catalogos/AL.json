@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "catalog_version": "2026.11.16",
-  "updated_at": "2026-11-16T13:37:24Z",
+  "catalog_version": "2026.11.23",
+  "updated_at": "2026-11-23T15:56:45Z",
   "uf": "AL",
   "estado": "Alagoas",
   "lexml_slug": "alagoas",
@@ -9,6 +9,515 @@
   "status": "atualizado",
   "minimum_expected": 100,
   "normas": [
+    {
+      "id": "sapl-al-4148",
+      "titulo": "LEI ORDINARIA nº 10120/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "10120",
+      "ano": "2026",
+      "data": "2026-11-19",
+      "ementa": "ALTERA O INCISO X DO DO ART. 1° DA LEI ESTADUAL N° 5.887, DE 6 DE DEZEMBO DE 1996, QUE INSTITUI O FUNDO ESPECIAL DE MODERNIZAÇÃO DO PODER JUDICIÁRIO DO ESTADO DE ALAGOAS (FUNJURIS).",
+      "assuntos": [
+        "10"
+      ],
+      "url_oficial": "https://sapl.al.al.leg.br/norma/4148",
+      "url_detalhe": "https://sapl.al.al.leg.br/norma/4148",
+      "url_lexml": "",
+      "texto_direto": true,
+      "documento_externo": false,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-al-4147",
+      "titulo": "LEI ORDINARIA nº 10119/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "10119",
+      "ano": "2026",
+      "data": "2026-11-18",
+      "ementa": "ALTERA A LEI ESTADUAL Nº 6.564, DE 05 DE JANEIRO DE 2005, CÓDIGO DE ORGANIZAÇÃO JUDICIÁRIA DO ESTADO DE ALAGOAS.",
+      "assuntos": [
+        "10"
+      ],
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4147/lei_no_10.119_de_18_de_novembro_de_2026.pdf",
+      "url_detalhe": "https://sapl.al.al.leg.br/norma/4147",
+      "url_lexml": "",
+      "texto_direto": false,
+      "documento_externo": true,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-al-4146",
+      "titulo": "LEI ORDINARIA nº 10118/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "10118",
+      "ano": "2026",
+      "data": "2026-11-18",
+      "ementa": "MENSAGEM N° 92/2026 REFERENTE AO PROJETO DE LEI QUE AUTORIZA O PODER EXECUTIVO A ABRIR, AO ORÇAMENTO VIGENTE, CRÉDITO SUPLEMENTAR EM FAVOR DO TRIBUNAL DE JUSTIÇA DO ESTADO DE ALAGOAS, NO VALOR QUE MENCIONA, E DÁ OUTRAS PROVIDÊNCIAS.",
+      "assuntos": [
+        "10"
+      ],
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4146/lei_no_10.118_de_18_de_novembro_de_2026.pdf",
+      "url_detalhe": "https://sapl.al.al.leg.br/norma/4146",
+      "url_lexml": "",
+      "texto_direto": false,
+      "documento_externo": true,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-al-4145",
+      "titulo": "LEI ORDINARIA nº 10117/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "10117",
+      "ano": "2026",
+      "data": "2026-11-18",
+      "ementa": "DISPÕE SOBRE A REVISÃO DOS SUBSÍDIOS E VENCIMENTOS DO QUADRO DE PESSOAL DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, E DÁ OUTRAS PROVIDÊNCIAS.",
+      "assuntos": [
+        "10",
+        "publicado no DOE do dia 19/11/2026."
+      ],
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4145/lei_no_10.117_de_18_de_novembro_de_2026.pdf",
+      "url_detalhe": "https://sapl.al.al.leg.br/norma/4145",
+      "url_lexml": "",
+      "texto_direto": false,
+      "documento_externo": true,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-al-4144",
+      "titulo": "LEI ORDINARIA nº 10116/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "10116",
+      "ano": "2026",
+      "data": "2026-11-17",
+      "ementa": "PROÍBE O VILIPÊNDIO DE DOGMAS E CRENÇAS RELATIVAS À RELIGIÃO CRISTÃ SOB FORMA DE SÁTIRA, RIDICULARIZAÇÃO E MENOSPREZO, NO ÂMBITO DO ESTADO DE ALAGOAS.",
+      "assuntos": [
+        "10"
+      ],
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4144/lei_no_10.116_de_17_de_novembro_de_2026.pdf",
+      "url_detalhe": "https://sapl.al.al.leg.br/norma/4144",
+      "url_lexml": "",
+      "texto_direto": false,
+      "documento_externo": true,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-al-4143",
+      "titulo": "LEI ORDINARIA nº 10115/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "10115",
+      "ano": "2026",
+      "data": "2026-11-17",
+      "ementa": "DISPÕE SOBRE MEDIDAS DE PROTEÇÃO E CONTINUIDADE FUNCIONAL AOS EMPREGADOS DA CAMPANHA DE SANEAMENTO DO ESTADO DE ALAGOAS- CASAL, EM CASO DE EXTINÇÃO, PRIVATIZAÇÃO, CONCESSÃO OU ALIENAÇÃO DO CONTROLE ACIONÁRIO, E DÁ OUTRAS PROVIDÊNCIAS.",
+      "assuntos": [],
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4143/lei_no_10.115_de_17_de_novembro_de_2026.pdf",
+      "url_detalhe": "https://sapl.al.al.leg.br/norma/4143",
+      "url_lexml": "",
+      "texto_direto": false,
+      "documento_externo": true,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-al-4142",
+      "titulo": "LEI ORDINARIA nº 10114/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "10114",
+      "ano": "2026",
+      "data": "2026-11-17",
+      "ementa": "DISPÕE SOBRE A DENOMINAÇÃO DA CRECHE DO PROGRAMA CRIA NA CIDADE DE MARAVILHA E DÁ OUTRAS PROVIDÊNCIAS.",
+      "assuntos": [
+        "10"
+      ],
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4142/lei_no_10.114_de_17_de_novembro_de_2026.pdf",
+      "url_detalhe": "https://sapl.al.al.leg.br/norma/4142",
+      "url_lexml": "",
+      "texto_direto": false,
+      "documento_externo": true,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-al-4141",
+      "titulo": "LEI ORDINARIA nº 10113/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "10113",
+      "ano": "2026",
+      "data": "2026-11-17",
+      "ementa": "CONCEDE O TÍTULO DE CIDADÃO HONORÁRIO DO ESTADO DE ALAGOAS À ILUSTRÍSSIMA SENHORA ROSIANA LIMA BELTRÃO SIQUEIRA.",
+      "assuntos": [
+        "10"
+      ],
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4141/lei_no_10.113_de_17_de_novembro_de_2026.pdf",
+      "url_detalhe": "https://sapl.al.al.leg.br/norma/4141",
+      "url_lexml": "",
+      "texto_direto": false,
+      "documento_externo": true,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-al-4140",
+      "titulo": "LEI ORDINARIA nº 10112/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "10112",
+      "ano": "2026",
+      "data": "2026-11-17",
+      "ementa": "DISPÕE SOBRE O REPASSE DO COUVERT ARTÍSTICO EM CASAS DE SHOWS, BARES, RESTAURANTES E ESTABELECIMENTOS SIMILARES NO ESTADO DE ALAGOAS.",
+      "assuntos": [
+        "10"
+      ],
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4140/lei_no_10.112_de_17_de_novembro_de_2026.pdf",
+      "url_detalhe": "https://sapl.al.al.leg.br/norma/4140",
+      "url_lexml": "",
+      "texto_direto": false,
+      "documento_externo": true,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-al-4139",
+      "titulo": "LEI ORDINARIA nº 10111/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "10111",
+      "ano": "2026",
+      "data": "2026-11-17",
+      "ementa": "TORNA OBRIGATÓRIA Á IMPLANTAÇÃO DE SISTEMA DE VIDEOMONITORAMENTO EM TODOS OS ESTABELECIMENTOS QUE PRESTAM ATENDIMENTO A CRIANÇAS, ADOLESCENTES E PESSOAS COM DEFICIÊNCIA OU FRAGILIDADES COGNITIVAS NO ÂMBITO DO ESTADO DE ALAGOAS",
+      "assuntos": [
+        "10"
+      ],
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4139/lei_no_10.111_de_17_de_novembro_de_2026.pdf",
+      "url_detalhe": "https://sapl.al.al.leg.br/norma/4139",
+      "url_lexml": "",
+      "texto_direto": false,
+      "documento_externo": true,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-al-4138",
+      "titulo": "LEI ORDINARIA nº 10110/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "10110",
+      "ano": "2026",
+      "data": "2026-11-17",
+      "ementa": "CONCEDE O TÍTULO DE CIDADÃ HONORÁRIA DO ESTADO DE ALAGOAS Á SRA. FLÁVIA PERMAN TENÓRIO.",
+      "assuntos": [
+        "10"
+      ],
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4138/lei_no_10.110_de_17_de_novembro_de_2026.pdf",
+      "url_detalhe": "https://sapl.al.al.leg.br/norma/4138",
+      "url_lexml": "",
+      "texto_direto": false,
+      "documento_externo": true,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-al-4137",
+      "titulo": "LEI ORDINARIA nº 10109/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "10109",
+      "ano": "2026",
+      "data": "2026-11-17",
+      "ementa": "CONSIDERA DE UTILIDADE PÚBLICA O CENTRO CULTURAL E ESPORTIVO CAPOEIRA PALMARINA.",
+      "assuntos": [
+        "10"
+      ],
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4137/lei_no_10.109_de_17_de_novembro_de_2026.pdf",
+      "url_detalhe": "https://sapl.al.al.leg.br/norma/4137",
+      "url_lexml": "",
+      "texto_direto": false,
+      "documento_externo": true,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-al-4136",
+      "titulo": "LEI ORDINARIA nº 10108/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "10108",
+      "ano": "2026",
+      "data": "2026-11-17",
+      "ementa": "CONCEDE O TÍTULO DE CIDADÃO HONORÁRIO AO MINISTRO BRUNO DANTAS NASCIMENTO.",
+      "assuntos": [
+        "10"
+      ],
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4136/lei_no_10.108_de_17_de_novembro_de_2026.pdf",
+      "url_detalhe": "https://sapl.al.al.leg.br/norma/4136",
+      "url_lexml": "",
+      "texto_direto": false,
+      "documento_externo": true,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-al-4135",
+      "titulo": "LEI ORDINARIA nº 10107/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "10107",
+      "ano": "2026",
+      "data": "2026-11-17",
+      "ementa": "DISPÕE SOBRE A INCLUSÃO DO EVENTO \"PEGA DE BOI NO MATO\" NO CALENDÁRIO OFICIAL DE EVENTOS DO ESTADO DE ALAGOAS E DÁ OUTRAS PROVIDÊNCIAS.",
+      "assuntos": [
+        "10"
+      ],
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4135/lei_no_10.107_de_17_de_novembro_de_2026.pdf",
+      "url_detalhe": "https://sapl.al.al.leg.br/norma/4135",
+      "url_lexml": "",
+      "texto_direto": false,
+      "documento_externo": true,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-al-4134",
+      "titulo": "LEI ORDINARIA nº 10106/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "10106",
+      "ano": "2026",
+      "data": "2026-11-17",
+      "ementa": "DENOMINA \"MENINO TOMÁS MAYA GUIMARÃES\" A CRECHE ESCOLA DO PROGRAMA CRIA LOCALIZADA NA UNIVERSIDADE FEDERAL DE ALAGOAS - UFAL.",
+      "assuntos": [
+        "10"
+      ],
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4134/lei_no_10.106_de_17_de_novembro_de_2026.pdf",
+      "url_detalhe": "https://sapl.al.al.leg.br/norma/4134",
+      "url_lexml": "",
+      "texto_direto": false,
+      "documento_externo": true,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-al-4133",
+      "titulo": "LEI ORDINARIA nº 10105/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "10105",
+      "ano": "2026",
+      "data": "2026-11-17",
+      "ementa": "RECONHECE AS CANOAS DE TOLDA QUE NAVEGAM NAS ÁGUAS DO RIO SÃO FRANCISCO, NO TRECHO QUE CORTA O ESTADO DE ALAGOAS, COMO PATRIMÔNIO CULTURAL DE NATUREZA MATERIAL DO ESTADO DE ALAGOAS, E DÁ OUTRAS PROVIDÊNCIAS.",
+      "assuntos": [
+        "10"
+      ],
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4133/lei_no_10.105_de_17_de_novembro_de_2026.pdf",
+      "url_detalhe": "https://sapl.al.al.leg.br/norma/4133",
+      "url_lexml": "",
+      "texto_direto": false,
+      "documento_externo": true,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-al-4132",
+      "titulo": "LEI ORDINARIA nº 10104/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "10104",
+      "ano": "2026",
+      "data": "2026-11-17",
+      "ementa": "INSTITUI O DIA ESTADUAL DAS COMUNIDADES ACOLHEDORAS TERAPÊUTICAS, NO ÂMBITO DO ESTADO DE ALAGOAS, E DÁ OUTRAS PROVIDÊNCIAS.",
+      "assuntos": [
+        "10"
+      ],
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4132/lei_no_10.104_de_17_de_novembro_de_2026.pdf",
+      "url_detalhe": "https://sapl.al.al.leg.br/norma/4132",
+      "url_lexml": "",
+      "texto_direto": false,
+      "documento_externo": true,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-al-4131",
+      "titulo": "LEI ORDINARIA nº 10103/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "10103",
+      "ano": "2026",
+      "data": "2026-11-17",
+      "ementa": "INSTITUI A POLÍTICA ESTADUAL DE FORNECIMENTO GRATUITO DE MEDICAMENTOS DERIVADOS DAS SUBSTÂNCIAS TIRZPATIDE E SEMAGLUTIDA, INDICADOS PARA PACIENTES COM DIABETES TIPO II E OBESIDADE GRAU 2 OU 3, COMPROVADOS CLINICAMENTE.",
+      "assuntos": [
+        "10"
+      ],
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4131/lei_no_10.103_de_17_de_novembro_de_2026.pdf",
+      "url_detalhe": "https://sapl.al.al.leg.br/norma/4131",
+      "url_lexml": "",
+      "texto_direto": false,
+      "documento_externo": true,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-al-4130",
+      "titulo": "LEI ORDINARIA nº 10102/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "10102",
+      "ano": "2026",
+      "data": "2026-11-17",
+      "ementa": "CONSIDERA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO DE MULHERES MUQUEQUEIRAS E PESCADORAS DE LAGOA AZEDA.",
+      "assuntos": [
+        "10"
+      ],
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4130/lei_no_10.102_de_17_de_novembro_de_2026.pdf",
+      "url_detalhe": "https://sapl.al.al.leg.br/norma/4130",
+      "url_lexml": "",
+      "texto_direto": false,
+      "documento_externo": true,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-al-4129",
+      "titulo": "LEI ORDINARIA nº 10101/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "10101",
+      "ano": "2026",
+      "data": "2026-11-17",
+      "ementa": "DISPÕE SOBRE A CRIAÇÃO DO CENTRO INTEGRADO DE ACOLHIMENTO, PREVENÇÃO E POSVENÇÃO DO SUICÍDIO E DA AUTOLESÃO (CAIS) NO ÂMBITO DA REDE DE ATENÇÃO PSICOSSOCIAL DO ESTADO DE ALAGOAS.",
+      "assuntos": [
+        "10"
+      ],
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4129/lei_no_10.101_de_17_de_novembro_de_2026.pdf",
+      "url_detalhe": "https://sapl.al.al.leg.br/norma/4129",
+      "url_lexml": "",
+      "texto_direto": false,
+      "documento_externo": true,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-al-4128",
+      "titulo": "LEI ORDINARIA nº 10100/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "10100",
+      "ano": "2026",
+      "data": "2026-11-17",
+      "ementa": "AUTORIZA O GOVERNO DO ESTADO A ESTABELECER MULTAS CONTRA O AGRESSOR EM CASO DE UTILIZAÇÃO DE SERVIÇOS PÚBLICOS NO ESTADO DE ALAGOAS.",
+      "assuntos": [
+        "10"
+      ],
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4128/lei_no_10.100_de_17_de_novembro_de_2026.pdf",
+      "url_detalhe": "https://sapl.al.al.leg.br/norma/4128",
+      "url_lexml": "",
+      "texto_direto": false,
+      "documento_externo": true,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-al-4127",
+      "titulo": "LEI ORDINARIA nº 10099/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "10099",
+      "ano": "2026",
+      "data": "2026-11-17",
+      "ementa": "CONSIDERA DE UTILIDADE PÚBLICA O INSTITUTO FAF DE POTENCIAL PLENO -IFPP E DÁ OUTRAS PROVIDÊNCIAS.",
+      "assuntos": [
+        "10"
+      ],
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4127/lei_no_10.099_de_17_de_novembro_de_2026.pdf",
+      "url_detalhe": "https://sapl.al.al.leg.br/norma/4127",
+      "url_lexml": "",
+      "texto_direto": false,
+      "documento_externo": true,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-al-4126",
+      "titulo": "LEI ORDINARIA nº 10098/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "10098",
+      "ano": "2026",
+      "data": "2026-11-17",
+      "ementa": "CONSIDERA DE UTILIDADE PÚBLICA ESTADUAL, A COOPERATIVA DE PRODUÇÃO DOS AGRICULTORES DO VALE DO MUNDAÚ - COOPAVAM, DO MUNICÍPIO DE SANTANA DO MUNDAÚ.",
+      "assuntos": [
+        "10",
+        "CONSIDERA DE UTILIDADE PÚBLICA ESTADUAL",
+        "A COOPERATIVA DE PRODUÇÃO DOS AGRICULTORES DO VALE DO MUNDAÚ - COOPAVAM",
+        "DO MUNICÍPIO DE SANTANA DO MUNDAÚ."
+      ],
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4126/lei_no_10.098_de_17_de_novembro_de_2026.pdf",
+      "url_detalhe": "https://sapl.al.al.leg.br/norma/4126",
+      "url_lexml": "",
+      "texto_direto": false,
+      "documento_externo": true,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-al-4123",
+      "titulo": "LEI ORDINARIA nº 10097/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "10097",
+      "ano": "2026",
+      "data": "2026-11-11",
+      "ementa": "AUTORIZA O PODER EXECUTIVO A ABRIR, AO ORÇAMENTO VIGENTE, CRÉDITO SUPLEMENTAR EM FAVOR DO TRIBUNAL DE JUSTIÇA DO ESTADO DE ALAGOAS, NO VALOR QUE MENCIONA, E DÁ OUTRAS PROVIDÊNCIAS.",
+      "assuntos": [
+        "10",
+        "AUTORIZA O PODER EXECUTIVO A ABRIR",
+        "AO ORÇAMENTO VIGENTE",
+        "CRÉDITO SUPLEMENTAR EM FAVOR DO TRIBUNAL DE JUSTIÇA DO ESTADO DE ALAGOAS."
+      ],
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4123/lei_no_10.097_de_11_de_novembro_de_2026.pdf",
+      "url_detalhe": "https://sapl.al.al.leg.br/norma/4123",
+      "url_lexml": "",
+      "texto_direto": false,
+      "documento_externo": true,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-al-4122",
+      "titulo": "LEI ORDINARIA nº 10096/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "10096",
+      "ano": "2026",
+      "data": "2026-11-11",
+      "ementa": "AUTORIZA O PODER EXECUTIVO A ABRIR, AO ORÇAMENTO VIGENTE, CRÉDITO SUPLEMENTAR EM FAVOR DO TRIBUNAL DE JUSTIÇA DO ESTADO DE ALAGOAS-TJ/AL, NO VALOR QUE MENCIONA, E DÁ OUTRAS PROVIDÊNCIAS.''",
+      "assuntos": [
+        "10"
+      ],
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4122/lei_no_10.096_de_11_de_novembro_de_2026.pdf",
+      "url_detalhe": "https://sapl.al.al.leg.br/norma/4122",
+      "url_lexml": "",
+      "texto_direto": false,
+      "documento_externo": true,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-al-4121",
+      "titulo": "LEI ORDINARIA nº 10095/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "10095",
+      "ano": "2026",
+      "data": "2026-11-11",
+      "ementa": "AUTORIZA O PODER EXECUTIVO A ABRIR AO ORÇAMENTO VIGENTE, CRÉDITO SUPLEMENTAR EM FAVOR DO TRIBUNAL DE CONTAS DO ESTADO DE ALAGOAS - TCE/AL, NO VALOR QUE MENCIONA, E DÁ OUTRAS PROVIDÊNCIAS.",
+      "assuntos": [
+        "10"
+      ],
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4121/lei_no_10.095_de_11_de_novembro_de_2026.pdf",
+      "url_detalhe": "https://sapl.al.al.leg.br/norma/4121",
+      "url_lexml": "",
+      "texto_direto": false,
+      "documento_externo": true,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-al-4120",
+      "titulo": "LEI ORDINARIA nº 10094/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "10094",
+      "ano": "2026",
+      "data": "2026-11-11",
+      "ementa": "AUTORIZA O PODER EXECUTIVO A ABRIR AO ORÇAMENTO VIGENTE, CRÉDITO SUPLEMENTAR EM FAVOR DO FUNDO ESPECIAL DE COMUNICAÇÃO DO TRIBUNAL DE CONTAS DO ESTADO DE ALAGOAS - FUNEC, NO VALOR QUE MENCIONA, E DÁ OUTRAS PROVIDÊNCIAS.",
+      "assuntos": [
+        "10"
+      ],
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4120/lei_no_10.094_de_11_de_novembro_de_2026.pdf",
+      "url_detalhe": "https://sapl.al.al.leg.br/norma/4120",
+      "url_lexml": "",
+      "texto_direto": false,
+      "documento_externo": true,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-al-4119",
+      "titulo": "LEI ORDINARIA nº 10093/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "10093",
+      "ano": "2026",
+      "data": "2026-11-11",
+      "ementa": "AUTORIZA O PODER EXECUTIVO A ABRIR AO ORÇAMENTO VIGENTE, CRÉDITO SUPLEMENTAR EM FAVOR DO TRIBUNAL DE CONTAS DO ESTADO DE ALAGOAS - TCE/AL, NO VALOR QUE MENCIONA, E DÁ OUTRAS PROVIDÊNCIAS.",
+      "assuntos": [
+        "10"
+      ],
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4119/lei_no_10.093_de_11_de_novembro_de_2026.pdf",
+      "url_detalhe": "https://sapl.al.al.leg.br/norma/4119",
+      "url_lexml": "",
+      "texto_direto": false,
+      "documento_externo": true,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
     {
       "id": "sapl-al-4117",
       "titulo": "LEI ORDINARIA nº 10092/2026",
@@ -5813,6 +6322,29 @@
       ],
       "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/3719/lei_no_9.796_de_12_de_janeiro_de_2026.pdf",
       "url_detalhe": "https://sapl.al.al.leg.br/norma/3719",
+      "url_lexml": "",
+      "texto_direto": false,
+      "documento_externo": true,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-al-4124",
+      "titulo": "LEI COMPLEMENTAR nº 73/2026",
+      "tipo": "Lei Complementar",
+      "numero": "73",
+      "ano": "2026",
+      "data": "2026-11-12",
+      "ementa": "ALTERA OS ARTS. 11, 67 E 80 DA LEI COMPLEMENTAR Nº 7, DE 18 DE JULHO DE 1991, QUE INSTITUI A LEI ORGÂNICA DA PROCURADORIA GERAL DO ESTADO - PGE, PARA DISPOR SOBRE O AFASTAMENTO E A CESSÃO DE PROCURADOR DE ESTADO.",
+      "assuntos": [
+        "10",
+        "ALTERA OS ARTS. 11",
+        "67 E 80 DA LEI COMPLEMENTAR Nº 7",
+        "DE 18 DE JULHO DE 1991",
+        "QUE INSTITUI A LEI ORGÂNICA DA PROCURADORIA GERAL DO ESTADO - PGE",
+        "PARA DISPOR SOBRE O AFASTAMENTO E A CESSÃO DE PROCURADOR DE ESTADO."
+      ],
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4124/lei_complementar_no_73_de_12_de_novembro.pdf",
+      "url_detalhe": "https://sapl.al.al.leg.br/norma/4124",
       "url_lexml": "",
       "texto_direto": false,
       "documento_externo": true,
@@ -60361,7 +60893,7 @@
       "data": "1989-01-10",
       "ementa": "PROMULGAÇÃO DA CONSTITUIÇÃO DO ESTADO DE ALAGOAS",
       "assuntos": [],
-      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/1989/2/constituicao_de_alagoas_ate_emenda_52.pdf",
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/1989/2/constituicao_de_alagoas_novo_livro_ate_ec_53.pdf",
       "url_detalhe": "https://sapl.al.al.leg.br/norma/2",
       "url_lexml": "",
       "texto_direto": false,

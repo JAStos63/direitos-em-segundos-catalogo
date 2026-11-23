@@ -2,15 +2,15 @@
   "uf": "PB",
   "estado": "Paraíba",
   "strategy": "sapl",
-  "started_at": "2026-11-16T14:24:19Z",
+  "started_at": "2026-11-23T16:47:09Z",
   "portal": "https://sapl.al.pb.leg.br/norma/pesquisar",
   "curated_seed_count": 0,
-  "finished_at": "2026-11-16T14:29:22Z",
+  "finished_at": "2026-11-23T16:54:45Z",
   "collected_count": 15089,
   "seed_count": 0,
   "final_count": 15089,
   "minimum_expected": 100,
   "status": "atualizado",
-  "direct_html_count": 22,
-  "external_document_count": 15067
+  "direct_html_count": 21,
+  "external_document_count": 15068
 }

@@ -2,15 +2,15 @@
   "uf": "AL",
   "estado": "Alagoas",
   "strategy": "sapl",
-  "started_at": "2026-11-16T13:36:06Z",
+  "started_at": "2026-11-23T15:55:47Z",
   "portal": "https://sapl.al.al.leg.br/norma/pesquisar",
   "curated_seed_count": 2,
-  "finished_at": "2026-11-16T13:37:24Z",
-  "collected_count": 3006,
+  "finished_at": "2026-11-23T15:56:45Z",
+  "collected_count": 3035,
   "seed_count": 2,
-  "final_count": 3008,
+  "final_count": 3037,
   "minimum_expected": 100,
   "status": "atualizado",
-  "direct_html_count": 80,
-  "external_document_count": 2928
+  "direct_html_count": 81,
+  "external_document_count": 2956
 }
