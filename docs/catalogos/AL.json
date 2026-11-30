@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "catalog_version": "2026.11.23",
-  "updated_at": "2026-11-23T15:56:45Z",
+  "catalog_version": "2026.11.30",
+  "updated_at": "2026-11-30T16:53:04Z",
   "uf": "AL",
   "estado": "Alagoas",
   "lexml_slug": "alagoas",
@@ -20,11 +20,11 @@
       "assuntos": [
         "10"
       ],
-      "url_oficial": "https://sapl.al.al.leg.br/norma/4148",
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4148/lei_no_10.120_de_19_de_novembro_de_2026.pdf",
       "url_detalhe": "https://sapl.al.al.leg.br/norma/4148",
       "url_lexml": "",
-      "texto_direto": true,
-      "documento_externo": false,
+      "texto_direto": false,
+      "documento_externo": true,
       "fonte_catalogo": "SAPL OpenAPI"
     },
     {
@@ -59976,7 +59976,7 @@
       "numero": "6114",
       "ano": "1999",
       "data": "1999-07-19",
-      "ementa": "CONCEDE TÍTULO DE &#8220;CIDADÃO HONORÁRIO DO ESTADO DE ALAGOAS&#8221;, AO EMINENTE ARCEBISPO DE MACEIÓ, DOM EDVALDO GONÇALVES AMARAL.",
+      "ementa": "CONCEDE TÍTULO DE \"CIDADÃO HONORÁRIO DO ESTADO DE ALAGOAS\" AO EMINENTE ARCEBISPO DE MACEIÓ, DOM EDVALDO GONÇALVES AMARAL.",
       "assuntos": [],
       "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/1999/456/456_texto_integral.pdf",
       "url_detalhe": "https://sapl.al.al.leg.br/norma/456",
