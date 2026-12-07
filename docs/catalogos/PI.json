@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "catalog_version": "2026.11.30",
-  "updated_at": "2026-11-30T17:51:21Z",
+  "catalog_version": "2026.12.07",
+  "updated_at": "2026-12-07T17:57:33Z",
   "uf": "PI",
   "estado": "Piauí",
   "lexml_slug": "piaui",
@@ -9,6 +9,22 @@
   "status": "atualizado",
   "minimum_expected": 100,
   "normas": [
+    {
+      "id": "sapl-pi-7250",
+      "titulo": "Lei nº 9140/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "9140",
+      "ano": "2026",
+      "data": "2026-11-27",
+      "ementa": "Dispõe sobre a revisão da circunscrição territorial do município de Santo Antônio de Lisboa.",
+      "assuntos": [],
+      "url_oficial": "http://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2026/7250/sei_0027734241_lei_9140.pdf",
+      "url_detalhe": "https://sapl.al.pi.leg.br/norma/7250",
+      "url_lexml": "",
+      "texto_direto": false,
+      "documento_externo": true,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
     {
       "id": "sapl-pi-7241",
       "titulo": "Lei nº 9139/2026",
@@ -20,6 +36,22 @@
       "assuntos": [],
       "url_oficial": "http://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2026/7241/lei_9139.pdf",
       "url_detalhe": "https://sapl.al.pi.leg.br/norma/7241",
+      "url_lexml": "",
+      "texto_direto": false,
+      "documento_externo": true,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-pi-7251",
+      "titulo": "Lei nº 9138/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "9138",
+      "ano": "2026",
+      "data": "2026-11-26",
+      "ementa": "Reconhece como de Utilidade Pública o Sindicato dos Trabalhadores em Telecomunicações no Estado do Piauí - SINTEL.",
+      "assuntos": [],
+      "url_oficial": "http://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2026/7251/sei_0027707582_lei_9138.pdf",
+      "url_detalhe": "https://sapl.al.pi.leg.br/norma/7251",
       "url_lexml": "",
       "texto_direto": false,
       "documento_externo": true,
@@ -1002,7 +1034,7 @@
       "data": "2026-07-09",
       "ementa": "Autoriza o Poder Executivo a contratar operação de crédito externo junto ao Banco Interamericano de Desenvolvimento – BID, no âmbito do Programa de Fortalecimento do Sistema Único de Saúde - SUS no Estado do Piauí, com a garantia da União, até o valor de R$ 698.880.000,00 (seiscentos e noventa e oito milhões, oitocentos e oitenta mil reais).",
       "assuntos": [],
-      "url_oficial": "http://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2026/7150/sei_00002.007325_2024_89.pdf",
+      "url_oficial": "http://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2026/7150/sei_0025214504_lei_9062.pdf",
       "url_detalhe": "https://sapl.al.pi.leg.br/norma/7150",
       "url_lexml": "",
       "texto_direto": false,
@@ -3312,7 +3344,7 @@
       "numero": "74",
       "ano": "2026",
       "data": "2026-11-24",
-      "ementa": "Altera o art. 95 da Constituição do Estado do Piauí para adequar a data da posse do Governador e do Vice-Governador do Estado ao art. 28 da Constituição Federal, na redação dada pela Emenda Constitucional nº 111, de 28 de setembro de 2021.",
+      "ementa": "Altera o art. 95 da Constituição do Estado do Piauí.",
       "assuntos": [],
       "url_oficial": "http://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2026/7248/ec_74.pdf",
       "url_detalhe": "https://sapl.al.pi.leg.br/norma/7248",
@@ -3330,7 +3362,7 @@
       "data": "2026-11-17",
       "ementa": "Acrescenta o art. 178-A à Constituição do Estado do Piauí, instituindo o Orçamento da Primeira Infância.",
       "assuntos": [],
-      "url_oficial": "http://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2026/7232/emenda_a_constituicao_73.pdf",
+      "url_oficial": "http://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2026/7232/ec_73.pdf",
       "url_detalhe": "https://sapl.al.pi.leg.br/norma/7232",
       "url_lexml": "",
       "texto_direto": false,
@@ -23370,7 +23402,7 @@
       "numero": "7725",
       "ano": "2022",
       "data": "2022-01-17",
-      "ementa": "DISPÕE SOBRE O CÓDIGO DE ÉTICA E DISCIPLINA DOS MILITARES DO ESTADO DO PIAUÍ - CEDME/PI.",
+      "ementa": "Dispõe sobre o Código de Ética e Disciplina dos Militares do Estado do Piauí – CEDME/PI.",
       "assuntos": [
         "53"
       ],
@@ -52158,6 +52190,24 @@
       "fonte_catalogo": "SAPL OpenAPI"
     },
     {
+      "id": "sapl-pi-7249",
+      "titulo": "Lei nº 6199/2012",
+      "tipo": "Lei Ordinária",
+      "numero": "6199",
+      "ano": "2012",
+      "data": "2012-03-27",
+      "ementa": "DISPÕE SOBRE A CRIAÇÃO E TRANSFORMAÇÃO NA ESTRUTURA ORGANIZACIONAL DA POLÍCIA MILITAR DO PIAUÍ DOS ÓRGÃOS DE DIREÇÃO E EXECUÇÃO QUE ESPECÍFICA E ALTERA A LEI N° 3.808, DE 16 DE JULHO DE 1981, A LEI N° 5.378, DE 10 DE FEVEREIRO DE 2004, A LEI N° 5.552, DE 23 DE MARÇO DE 2006, A LEI COMPLEMENTAR N° 168, DE 19 DE MAIO DE 2011, E DÁ OUTRAS PROVIDÊNCIAS.",
+      "assuntos": [
+        "53"
+      ],
+      "url_oficial": "http://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2012/7249/006199_-_lei_6.199_de_27_de_marco_de_2012.pdf",
+      "url_detalhe": "https://sapl.al.pi.leg.br/norma/7249",
+      "url_lexml": "",
+      "texto_direto": false,
+      "documento_externo": true,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
       "id": "sapl-pi-1523",
       "titulo": "Lei nº 6197/2012",
       "tipo": "Lei Ordinária",
@@ -53881,6 +53931,22 @@
       "assuntos": [],
       "url_oficial": "http://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2011/5894/lc_169.pdf",
       "url_detalhe": "https://sapl.al.pi.leg.br/norma/5894",
+      "url_lexml": "",
+      "texto_direto": false,
+      "documento_externo": true,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-pi-7252",
+      "titulo": "Lei Complementar nº 168/2011",
+      "tipo": "Lei Complementar",
+      "numero": "168",
+      "ano": "2011",
+      "data": "2011-05-19",
+      "ementa": "DISPÕE SOBRE A CRIAÇÃO E TRANSFORMAÇÃO NA ESTRUTURA ORGANIZACIONAL DA POLÍCIA MILITAR DO PIAUÍ DOS ÓRGÃOS DE DIREÇÃO E EXECUÇÃO QUE ESPECIFICA E ALTERA A LEI Nº 3.808, DE 16 DE JULHO DE 1981, A LEI Nº 5.378, DE 10 DE FEVEREIRO DE 2004; A LEI COMPLEMENTAR Nº 68, DE 22 DE MARÇO DE 2006; A LEI Nº 5.552, DE 23 DE MARÇO DE 2006; E DÁ OUTRAS PROVIDÊNCIAS.",
+      "assuntos": [],
+      "url_oficial": "http://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2011/7252/lc_168_2011.pdf",
+      "url_detalhe": "https://sapl.al.pi.leg.br/norma/7252",
       "url_lexml": "",
       "texto_direto": false,
       "documento_externo": true,
@@ -65316,7 +65382,7 @@
       "tipo": "Lei Ordinária",
       "numero": "5378-1",
       "ano": "2004",
-      "data": "2004-04-24",
+      "data": "2004-03-24",
       "ementa": "ACRESCENTA PARÁGRAFO ÚNICO AO ART. DA LEI Nº 4.050, DE 12 DE MAIO DE 1986.",
       "assuntos": [
         "66",
@@ -108132,6 +108198,24 @@
       "fonte_catalogo": "SAPL OpenAPI"
     },
     {
+      "id": "sapl-pi-3981",
+      "titulo": "Lei Delegada nº 3018/1970",
+      "tipo": "Lei Delegada",
+      "numero": "3018",
+      "ano": "1970",
+      "data": "1970-05-29",
+      "ementa": "CONSIDERA DE UTILIDADE PÚBLICA, A SOCIEDADE PIAUIENSE DE GINECOLOGIA E OBSTETRÍCIA, DE TERESINA.",
+      "assuntos": [
+        "26"
+      ],
+      "url_oficial": "http://sapl.al.pi.leg.br/media/sapl/public/normajuridica/1970/3981/3981_texto_integral.tiff",
+      "url_detalhe": "https://sapl.al.pi.leg.br/norma/3981",
+      "url_lexml": "",
+      "texto_direto": true,
+      "documento_externo": false,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
       "id": "sapl-pi-2958",
       "titulo": "Lei nº 3018/1970",
       "tipo": "Lei Ordinária",
@@ -108149,24 +108233,6 @@
       "url_lexml": "",
       "texto_direto": false,
       "documento_externo": true,
-      "fonte_catalogo": "SAPL OpenAPI"
-    },
-    {
-      "id": "sapl-pi-3981",
-      "titulo": "Lei Delegada nº 3018/1970",
-      "tipo": "Lei Delegada",
-      "numero": "3018",
-      "ano": "1970",
-      "data": "1970-05-29",
-      "ementa": "CONSIDERA DE UTILIDADE PÚBLICA, A SOCIEDADE PIAUIENSE DE GINECOLOGIA E OBSTETRÍCIA, DE TERESINA.",
-      "assuntos": [
-        "26"
-      ],
-      "url_oficial": "http://sapl.al.pi.leg.br/media/sapl/public/normajuridica/1970/3981/3981_texto_integral.tiff",
-      "url_detalhe": "https://sapl.al.pi.leg.br/norma/3981",
-      "url_lexml": "",
-      "texto_direto": true,
-      "documento_externo": false,
       "fonte_catalogo": "SAPL OpenAPI"
     },
     {

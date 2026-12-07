@@ -2,10 +2,10 @@
   "uf": "ES",
   "estado": "Espírito Santo",
   "strategy": "generic",
-  "started_at": "2026-11-30T16:59:15Z",
+  "started_at": "2026-12-07T17:09:44Z",
   "portal": "https://www3.al.es.gov.br/legislacao/",
   "curated_seed_count": 0,
-  "finished_at": "2026-11-30T17:26:17Z",
+  "finished_at": "2026-12-07T17:39:36Z",
   "status": "erro",
   "error": "RuntimeError('nenhum endereço de norma descoberto')",
   "traceback": "Traceback (most recent call last):\n  File \"/home/runner/work/direitos-em-segundos-catalogo/direitos-em-segundos-catalogo/scripts/collect_state.py\", line 92, in main\n    collected = connector.collect(\n                ^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/direitos-em-segundos-catalogo/direitos-em-segundos-catalogo/scripts/lib/generic.py\", line 76, in collect\n    raise RuntimeError(\"nenhum endereço de norma descoberto\")\nRuntimeError: nenhum endereço de norma descoberto\n"

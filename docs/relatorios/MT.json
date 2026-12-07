@@ -2,15 +2,11 @@
   "uf": "MT",
   "estado": "Mato Grosso",
   "strategy": "generic",
-  "started_at": "2026-11-30T17:03:39Z",
+  "started_at": "2026-12-07T17:17:11Z",
   "portal": "https://www.al.mt.gov.br/norma-juridica",
   "curated_seed_count": 0,
-  "finished_at": "2026-11-30T17:16:31Z",
-  "collected_count": 230,
-  "seed_count": 0,
-  "final_count": 230,
-  "minimum_expected": 100,
-  "status": "atualizado",
-  "direct_html_count": 230,
-  "external_document_count": 0
+  "finished_at": "2026-12-07T17:23:20Z",
+  "status": "erro",
+  "error": "RuntimeError('nenhum endereço de norma descoberto')",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/runner/work/direitos-em-segundos-catalogo/direitos-em-segundos-catalogo/scripts/collect_state.py\", line 92, in main\n    collected = connector.collect(\n                ^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/direitos-em-segundos-catalogo/direitos-em-segundos-catalogo/scripts/lib/generic.py\", line 76, in collect\n    raise RuntimeError(\"nenhum endereço de norma descoberto\")\nRuntimeError: nenhum endereço de norma descoberto\n"
 }

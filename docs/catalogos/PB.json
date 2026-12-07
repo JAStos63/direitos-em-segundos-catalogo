@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "catalog_version": "2026.11.30",
-  "updated_at": "2026-11-30T17:38:39Z",
+  "catalog_version": "2026.12.07",
+  "updated_at": "2026-12-07T17:50:17Z",
   "uf": "PB",
   "estado": "Paraíba",
   "lexml_slug": "paraiba",
@@ -9,6 +9,688 @@
   "status": "atualizado",
   "minimum_expected": 100,
   "normas": [
+    {
+      "id": "sapl-pb-19321",
+      "titulo": "Lei Ordinária nº 14784/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "14784",
+      "ano": "2026",
+      "data": "2026-12-01",
+      "ementa": "Institui o Programa Estadual de Valorização da Mulher Artesã, no âmbito do Estado da Paraíba, e dá outras providências.",
+      "assuntos": [
+        "25"
+      ],
+      "url_oficial": "https://sapl.al.pb.leg.br/norma/19321",
+      "url_detalhe": "https://sapl.al.pb.leg.br/norma/19321",
+      "url_lexml": "",
+      "texto_direto": true,
+      "documento_externo": false,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-pb-19320",
+      "titulo": "Lei Ordinária nº 14783/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "14783",
+      "ano": "2026",
+      "data": "2026-12-01",
+      "ementa": "Institui o Programa Estadual de Acolhimento às Vítimas de Violência de Gênero e Violência Sexual no âmbito das instituições públicas e privadas integrantes do sistema estadual de ensino.",
+      "assuntos": [
+        "27",
+        "13",
+        "12",
+        "25",
+        "159"
+      ],
+      "url_oficial": "https://sapl.al.pb.leg.br/norma/19320",
+      "url_detalhe": "https://sapl.al.pb.leg.br/norma/19320",
+      "url_lexml": "",
+      "texto_direto": true,
+      "documento_externo": false,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-pb-19319",
+      "titulo": "Lei Ordinária nº 14782/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "14782",
+      "ano": "2026",
+      "data": "2026-12-01",
+      "ementa": "Denomina de Antônio Crisanto Dantas a barragem do domínio público estadual, localizada no município de Catingueira, neste Estado.",
+      "assuntos": [
+        "54"
+      ],
+      "url_oficial": "https://sapl.al.pb.leg.br/norma/19319",
+      "url_detalhe": "https://sapl.al.pb.leg.br/norma/19319",
+      "url_lexml": "",
+      "texto_direto": true,
+      "documento_externo": false,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-pb-19318",
+      "titulo": "Lei Ordinária nº 14781/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "14781",
+      "ano": "2026",
+      "data": "2026-12-01",
+      "ementa": "Denomina de Vereador Antônio Rodrigues da Silva - Tota Barreto o trecho de acesso ao povoado de Santa Rosa, localizado na PB-139, na região de Barra de Santa Rosa, neste Estado",
+      "assuntos": [
+        "54"
+      ],
+      "url_oficial": "https://sapl.al.pb.leg.br/norma/19318",
+      "url_detalhe": "https://sapl.al.pb.leg.br/norma/19318",
+      "url_lexml": "",
+      "texto_direto": true,
+      "documento_externo": false,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-pb-19317",
+      "titulo": "Lei Ordinária nº 14780/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "14780",
+      "ano": "2026",
+      "data": "2026-12-01",
+      "ementa": "Reconhece a atividade da pesca esportiva como modalidade de relevante interesse econômico, turístico, esportivo e cultural no âmbito do Estado da Paraíba.",
+      "assuntos": [
+        "15",
+        "20"
+      ],
+      "url_oficial": "https://sapl.al.pb.leg.br/norma/19317",
+      "url_detalhe": "https://sapl.al.pb.leg.br/norma/19317",
+      "url_lexml": "",
+      "texto_direto": true,
+      "documento_externo": false,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-pb-19316",
+      "titulo": "Lei Ordinária nº 14779/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "14779",
+      "ano": "2026",
+      "data": "2026-12-01",
+      "ementa": "Reconhece como Patrimônio Cultural Imaterial do Estado da Paraíba a Romaria Mariana para o Belém, no município de Tavares, e dá outras providências.",
+      "assuntos": [
+        "17"
+      ],
+      "url_oficial": "https://sapl.al.pb.leg.br/norma/19316",
+      "url_detalhe": "https://sapl.al.pb.leg.br/norma/19316",
+      "url_lexml": "",
+      "texto_direto": true,
+      "documento_externo": false,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-pb-19315",
+      "titulo": "Lei Ordinária nº 14778/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "14778",
+      "ano": "2026",
+      "data": "2026-12-01",
+      "ementa": "Institui a Política Estadual de Incentivo ao Esporte de Base Feminino no Estado da Paraíba e dá outras providências.",
+      "assuntos": [
+        "15",
+        "25"
+      ],
+      "url_oficial": "https://sapl.al.pb.leg.br/norma/19315",
+      "url_detalhe": "https://sapl.al.pb.leg.br/norma/19315",
+      "url_lexml": "",
+      "texto_direto": true,
+      "documento_externo": false,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-pb-19314",
+      "titulo": "Lei Ordinária nº 14777/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "14777",
+      "ano": "2026",
+      "data": "2026-12-01",
+      "ementa": "Institui diretrizes para a criação de Protocolos de Comunicação Simplificada entre família e escola na rede pública estadual.",
+      "assuntos": [
+        "27",
+        "13",
+        "12"
+      ],
+      "url_oficial": "https://sapl.al.pb.leg.br/norma/19314",
+      "url_detalhe": "https://sapl.al.pb.leg.br/norma/19314",
+      "url_lexml": "",
+      "texto_direto": true,
+      "documento_externo": false,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-pb-19313",
+      "titulo": "Lei Ordinária nº 14776/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "14776",
+      "ano": "2026",
+      "data": "2026-12-01",
+      "ementa": "Institui diretrizes para o incentivo à Economia Azul, no âmbito do Estado da Paraíba, e dá outras providências.",
+      "assuntos": [
+        "20"
+      ],
+      "url_oficial": "https://sapl.al.pb.leg.br/norma/19313",
+      "url_detalhe": "https://sapl.al.pb.leg.br/norma/19313",
+      "url_lexml": "",
+      "texto_direto": true,
+      "documento_externo": false,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-pb-19312",
+      "titulo": "Lei Ordinária nº 14775/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "14775",
+      "ano": "2026",
+      "data": "2026-12-01",
+      "ementa": "Institui a Política Estadual de Incentivo à Identificação Preventiva de Crianças em Eventos de Grande Circulação de Pessoas, no âmbito do Estado da Paraíba.",
+      "assuntos": [
+        "27",
+        "18"
+      ],
+      "url_oficial": "https://sapl.al.pb.leg.br/norma/19312",
+      "url_detalhe": "https://sapl.al.pb.leg.br/norma/19312",
+      "url_lexml": "",
+      "texto_direto": true,
+      "documento_externo": false,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-pb-19311",
+      "titulo": "Lei Ordinária nº 14774/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "14774",
+      "ano": "2026",
+      "data": "2026-12-01",
+      "ementa": "Institui o Programa Estadual de Terapia Nutricional para alunos com Transtorno do Espectro Autista-TEA, nas unidades escolares da rede pública de ensino do Estado da Paraíba e dá outras providências.",
+      "assuntos": [
+        "13",
+        "12",
+        "33",
+        "14",
+        "160"
+      ],
+      "url_oficial": "https://sapl.al.pb.leg.br/norma/19311",
+      "url_detalhe": "https://sapl.al.pb.leg.br/norma/19311",
+      "url_lexml": "",
+      "texto_direto": true,
+      "documento_externo": false,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-pb-19310",
+      "titulo": "Lei Ordinária nº 14773/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "14773",
+      "ano": "2026",
+      "data": "2026-12-01",
+      "ementa": "Dispõe sobre a prevenção e o combate à discriminação por convicção política nas relações de consumo e no atendimento ao público, institui medidas de conscientização no Estado da Paraíba e dá outras providência.",
+      "assuntos": [
+        "55",
+        "35"
+      ],
+      "url_oficial": "https://sapl.al.pb.leg.br/norma/19310",
+      "url_detalhe": "https://sapl.al.pb.leg.br/norma/19310",
+      "url_lexml": "",
+      "texto_direto": true,
+      "documento_externo": false,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-pb-19309",
+      "titulo": "Lei Ordinária nº 14772/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "14772",
+      "ano": "2026",
+      "data": "2026-12-01",
+      "ementa": "Dispõe sobre a aceitação de documento de identidade digital no embarque de passageiros em empresas de transporte rodoviário intermunicipal no Estado da Paraíba.",
+      "assuntos": [
+        "35",
+        "24"
+      ],
+      "url_oficial": "https://sapl.al.pb.leg.br/norma/19309",
+      "url_detalhe": "https://sapl.al.pb.leg.br/norma/19309",
+      "url_lexml": "",
+      "texto_direto": true,
+      "documento_externo": false,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-pb-19308",
+      "titulo": "Lei Ordinária nº 14771/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "14771",
+      "ano": "2026",
+      "data": "2026-12-01",
+      "ementa": "Cria o Selo Respeito ao Consumidor Idoso concedido às instituições financeiras que adotarem protocolos rigorosos na proteção dos consumidores idosos, incentivando boas práticas no setor no Estado da Paraíba.",
+      "assuntos": [
+        "35",
+        "26"
+      ],
+      "url_oficial": "https://sapl.al.pb.leg.br/norma/19308",
+      "url_detalhe": "https://sapl.al.pb.leg.br/norma/19308",
+      "url_lexml": "",
+      "texto_direto": true,
+      "documento_externo": false,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-pb-19307",
+      "titulo": "Lei Ordinária nº 14770/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "14770",
+      "ano": "2026",
+      "data": "2026-12-01",
+      "ementa": "Institui o Dia Estadual de Incentivo à Prática de Esportes na Terceira Idade.",
+      "assuntos": [
+        "15",
+        "26"
+      ],
+      "url_oficial": "https://sapl.al.pb.leg.br/norma/19307",
+      "url_detalhe": "https://sapl.al.pb.leg.br/norma/19307",
+      "url_lexml": "",
+      "texto_direto": true,
+      "documento_externo": false,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-pb-19306",
+      "titulo": "Lei Ordinária nº 14769/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "14769",
+      "ano": "2026",
+      "data": "2026-12-01",
+      "ementa": "Concede o Título de Cidadão Paraibano ao Senhor Magno Santos Cerqueira.",
+      "assuntos": [
+        "76",
+        "79"
+      ],
+      "url_oficial": "https://sapl.al.pb.leg.br/norma/19306",
+      "url_detalhe": "https://sapl.al.pb.leg.br/norma/19306",
+      "url_lexml": "",
+      "texto_direto": true,
+      "documento_externo": false,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-pb-19305",
+      "titulo": "Lei Ordinária nº 14768/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "14768",
+      "ano": "2026",
+      "data": "2026-12-01",
+      "ementa": "Concede o Título de Cidadão Paraibano ao Senhor Luiz Paulino de Lima Júnior.",
+      "assuntos": [
+        "76",
+        "79"
+      ],
+      "url_oficial": "https://sapl.al.pb.leg.br/norma/19305",
+      "url_detalhe": "https://sapl.al.pb.leg.br/norma/19305",
+      "url_lexml": "",
+      "texto_direto": true,
+      "documento_externo": false,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-pb-19304",
+      "titulo": "Lei Ordinária nº 14767/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "14767",
+      "ano": "2026",
+      "data": "2026-12-01",
+      "ementa": "Concede o Título de Cidadão Paraibano ao Senhor José Otávio Aguiar.",
+      "assuntos": [
+        "76",
+        "79"
+      ],
+      "url_oficial": "https://sapl.al.pb.leg.br/norma/19304",
+      "url_detalhe": "https://sapl.al.pb.leg.br/norma/19304",
+      "url_lexml": "",
+      "texto_direto": true,
+      "documento_externo": false,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-pb-19303",
+      "titulo": "Lei Ordinária nº 14766/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "14766",
+      "ano": "2026",
+      "data": "2026-12-01",
+      "ementa": "Concede o Título de Cidadão Paraibano ao Senhor José Augusto de Moraes.",
+      "assuntos": [
+        "76",
+        "79"
+      ],
+      "url_oficial": "https://sapl.al.pb.leg.br/norma/19303",
+      "url_detalhe": "https://sapl.al.pb.leg.br/norma/19303",
+      "url_lexml": "",
+      "texto_direto": true,
+      "documento_externo": false,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-pb-19302",
+      "titulo": "Lei Ordinária nº 14765/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "14765",
+      "ano": "2026",
+      "data": "2026-12-01",
+      "ementa": "Concede o Título de Cidadão Paraibano ao Senhor Marcelo Rennó de Siqueira Antunes.",
+      "assuntos": [
+        "76",
+        "79"
+      ],
+      "url_oficial": "https://sapl.al.pb.leg.br/norma/19302",
+      "url_detalhe": "https://sapl.al.pb.leg.br/norma/19302",
+      "url_lexml": "",
+      "texto_direto": true,
+      "documento_externo": false,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-pb-19301",
+      "titulo": "Lei Ordinária nº 14764/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "14764",
+      "ano": "2026",
+      "data": "2026-12-01",
+      "ementa": "Concede o Título de Cidadão Paraibano ao cantor Josenildo Inácio da Silva – Neno.",
+      "assuntos": [
+        "76",
+        "79"
+      ],
+      "url_oficial": "https://sapl.al.pb.leg.br/norma/19301",
+      "url_detalhe": "https://sapl.al.pb.leg.br/norma/19301",
+      "url_lexml": "",
+      "texto_direto": true,
+      "documento_externo": false,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-pb-19300",
+      "titulo": "Lei Ordinária nº 14763/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "14763",
+      "ano": "2026",
+      "data": "2026-12-01",
+      "ementa": "Concede o Título de Cidadão Paraibano ao Senhor Jair Urbano de Queiroz.",
+      "assuntos": [
+        "76",
+        "79"
+      ],
+      "url_oficial": "https://sapl.al.pb.leg.br/norma/19300",
+      "url_detalhe": "https://sapl.al.pb.leg.br/norma/19300",
+      "url_lexml": "",
+      "texto_direto": true,
+      "documento_externo": false,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-pb-19299",
+      "titulo": "Lei Ordinária nº 14762/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "14762",
+      "ano": "2026",
+      "data": "2026-12-01",
+      "ementa": "Concede o Título de Cidadão Paraibano ao Senhor Manoel Demócrito de Assis.",
+      "assuntos": [
+        "76",
+        "79"
+      ],
+      "url_oficial": "https://sapl.al.pb.leg.br/norma/19299",
+      "url_detalhe": "https://sapl.al.pb.leg.br/norma/19299",
+      "url_lexml": "",
+      "texto_direto": true,
+      "documento_externo": false,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-pb-19298",
+      "titulo": "Lei Ordinária nº 14761/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "14761",
+      "ano": "2026",
+      "data": "2026-12-01",
+      "ementa": "Concede o Título de Cidadão Paraibano ao Senhor Dagoberto Borba Borges.",
+      "assuntos": [
+        "76",
+        "79"
+      ],
+      "url_oficial": "https://sapl.al.pb.leg.br/norma/19298",
+      "url_detalhe": "https://sapl.al.pb.leg.br/norma/19298",
+      "url_lexml": "",
+      "texto_direto": true,
+      "documento_externo": false,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-pb-19297",
+      "titulo": "Lei Ordinária nº 14760/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "14760",
+      "ano": "2026",
+      "data": "2026-12-01",
+      "ementa": "Concede o Título de Cidadão Paraibano ao General de Brigada Helton Fernandes de Andrade.",
+      "assuntos": [
+        "76",
+        "79"
+      ],
+      "url_oficial": "https://sapl.al.pb.leg.br/norma/19297",
+      "url_detalhe": "https://sapl.al.pb.leg.br/norma/19297",
+      "url_lexml": "",
+      "texto_direto": true,
+      "documento_externo": false,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-pb-19296",
+      "titulo": "Lei Ordinária nº 14759/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "14759",
+      "ano": "2026",
+      "data": "2026-12-01",
+      "ementa": "Concede o Título de Cidadã Paraibana à Senhora Sâmya Ferreira Maia.",
+      "assuntos": [
+        "76",
+        "79"
+      ],
+      "url_oficial": "https://sapl.al.pb.leg.br/norma/19296",
+      "url_detalhe": "https://sapl.al.pb.leg.br/norma/19296",
+      "url_lexml": "",
+      "texto_direto": true,
+      "documento_externo": false,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-pb-19295",
+      "titulo": "Lei Ordinária nº 14758/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "14758",
+      "ano": "2026",
+      "data": "2026-12-01",
+      "ementa": "Reconhece, no âmbito do Estado da Paraíba, a pesca subaquática amadora como prática esportiva e estabelece critérios para sua regulamentação, na forma que especifica.",
+      "assuntos": [
+        "15",
+        "20"
+      ],
+      "url_oficial": "https://sapl.al.pb.leg.br/norma/19295",
+      "url_detalhe": "https://sapl.al.pb.leg.br/norma/19295",
+      "url_lexml": "",
+      "texto_direto": true,
+      "documento_externo": false,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-pb-19294",
+      "titulo": "Lei Ordinária nº 14757/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "14757",
+      "ano": "2026",
+      "data": "2026-12-01",
+      "ementa": "Reconhece como Patrimônio Cultural e Bem Imaterial do Estado da Paraíba o Coral Maestro Pedro Santos da Assembleia Legislativa do Estado da Paraíba.",
+      "assuntos": [
+        "17"
+      ],
+      "url_oficial": "https://sapl.al.pb.leg.br/norma/19294",
+      "url_detalhe": "https://sapl.al.pb.leg.br/norma/19294",
+      "url_lexml": "",
+      "texto_direto": true,
+      "documento_externo": false,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-pb-19293",
+      "titulo": "Lei Ordinária nº 14756/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "14756",
+      "ano": "2026",
+      "data": "2026-12-01",
+      "ementa": "Reconhece como Patrimônio Histórico, Cultural e Bem Imaterial do Estado da Paraíba a tradicional Festa de São Pedro, realizada no município de São José dos Cordeiros/PB, neste Estado.",
+      "assuntos": [
+        "17"
+      ],
+      "url_oficial": "https://sapl.al.pb.leg.br/norma/19293",
+      "url_detalhe": "https://sapl.al.pb.leg.br/norma/19293",
+      "url_lexml": "",
+      "texto_direto": true,
+      "documento_externo": false,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-pb-19292",
+      "titulo": "Lei Ordinária nº 14755/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "14755",
+      "ano": "2026",
+      "data": "2026-12-01",
+      "ementa": "Reconhece como Patrimônio Histórico, Cultural e Bem Imaterial do Estado da Paraíba a tradicional Festa de Santo Antônio, realizada no município de Riacho de Santo Antônio, neste Estado.",
+      "assuntos": [
+        "17"
+      ],
+      "url_oficial": "https://sapl.al.pb.leg.br/norma/19292",
+      "url_detalhe": "https://sapl.al.pb.leg.br/norma/19292",
+      "url_lexml": "",
+      "texto_direto": true,
+      "documento_externo": false,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-pb-19291",
+      "titulo": "Lei Ordinária nº 14754/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "14754",
+      "ano": "2026",
+      "data": "2026-12-01",
+      "ementa": "Dispõe sobre a obrigatoriedade de funcionamento ininterrupto de Banco de Leite Humano (BLH) e Posto de Coleta de Leite Humano (PCLH) em todas as maternidades gerenciadas pelo Estado da Paraíba.",
+      "assuntos": [
+        "27",
+        "14"
+      ],
+      "url_oficial": "https://sapl.al.pb.leg.br/norma/19291",
+      "url_detalhe": "https://sapl.al.pb.leg.br/norma/19291",
+      "url_lexml": "",
+      "texto_direto": true,
+      "documento_externo": false,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-pb-19290",
+      "titulo": "Lei Ordinária nº 14753/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "14753",
+      "ano": "2026",
+      "data": "2026-12-01",
+      "ementa": "Dispõe sobre a obrigatoriedade de prestação de contas, à Assembleia Legislativa do Estado da Paraíba, por parte dos gestores públicos que recebam recursos oriundos de emendas parlamentares estaduais, e dá outras providências.",
+      "assuntos": [
+        "43",
+        "49",
+        "40"
+      ],
+      "url_oficial": "https://sapl.al.pb.leg.br/norma/19290",
+      "url_detalhe": "https://sapl.al.pb.leg.br/norma/19290",
+      "url_lexml": "",
+      "texto_direto": true,
+      "documento_externo": false,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-pb-19289",
+      "titulo": "Lei Ordinária nº 14752/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "14752",
+      "ano": "2026",
+      "data": "2026-12-01",
+      "ementa": "Obriga a instalação de elevador com dimensões que comportem o uso de maca hospitalar em edificações de uso coletivo ou privado.",
+      "assuntos": [
+        "35",
+        "14"
+      ],
+      "url_oficial": "https://sapl.al.pb.leg.br/norma/19289",
+      "url_detalhe": "https://sapl.al.pb.leg.br/norma/19289",
+      "url_lexml": "",
+      "texto_direto": true,
+      "documento_externo": false,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-pb-19288",
+      "titulo": "Lei Ordinária nº 14751/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "14751",
+      "ano": "2026",
+      "data": "2026-12-01",
+      "ementa": "Reconhece como Patrimônio Histórico e Cultural do Estado da Paraíba o Yayú Clube, localizado no município de Santa Luzia, neste Estado.",
+      "assuntos": [
+        "17"
+      ],
+      "url_oficial": "https://sapl.al.pb.leg.br/norma/19288",
+      "url_detalhe": "https://sapl.al.pb.leg.br/norma/19288",
+      "url_lexml": "",
+      "texto_direto": true,
+      "documento_externo": false,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-pb-19287",
+      "titulo": "Lei Ordinária nº 14750/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "14750",
+      "ano": "2026",
+      "data": "2026-12-01",
+      "ementa": "Dispõe sobre a proibição do uso de fogos de artifício e de paredões de som nas proximidades de animais em eventos equestres no âmbito do Estado da Paraíba e dá outras providências.",
+      "assuntos": [
+        "28"
+      ],
+      "url_oficial": "https://sapl.al.pb.leg.br/norma/19287",
+      "url_detalhe": "https://sapl.al.pb.leg.br/norma/19287",
+      "url_lexml": "",
+      "texto_direto": true,
+      "documento_externo": false,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-pb-19286",
+      "titulo": "Lei Ordinária nº 14749/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "14749",
+      "ano": "2026",
+      "data": "2026-11-30",
+      "ementa": "Dispõe sobre critérios especiais para a promoção dos militares das forças de segurança e dá outras providências.",
+      "assuntos": [
+        "53",
+        "77"
+      ],
+      "url_oficial": "https://sapl.al.pb.leg.br/norma/19286",
+      "url_detalhe": "https://sapl.al.pb.leg.br/norma/19286",
+      "url_lexml": "",
+      "texto_direto": true,
+      "documento_externo": false,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
     {
       "id": "sapl-pb-19279",
       "titulo": "Lei Ordinária nº 14748/2026",
@@ -151550,24 +152232,6 @@
       "fonte_catalogo": "SAPL OpenAPI"
     },
     {
-      "id": "sapl-pb-6860",
-      "titulo": "Lei Complementar nº 7069/2002",
-      "tipo": "Lei Complementar",
-      "numero": "7069",
-      "ano": "2002",
-      "data": "2002-04-12",
-      "ementa": "INSTITUI O SISTEMA ESTADUAL DE VIGILÂNCIA SANITÁRIA DA PARAÍBA - SEVISA-PB, CRIA A AGÊNCIA ESTADUAL DE VIGILÂNCIA SANITÁRIA DA PARAÍBA - AGEVISA, E DÁ OUTRAS PROVIDÊNCIAS.",
-      "assuntos": [
-        "1"
-      ],
-      "url_oficial": "http://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2002/6860/6860_texto_integral.pdf",
-      "url_detalhe": "https://sapl.al.pb.leg.br/norma/6860",
-      "url_lexml": "",
-      "texto_direto": false,
-      "documento_externo": true,
-      "fonte_catalogo": "SAPL OpenAPI"
-    },
-    {
       "id": "sapl-pb-8265",
       "titulo": "Lei Ordinária nº 7069/2002",
       "tipo": "Lei Ordinária",
@@ -151581,6 +152245,24 @@
       ],
       "url_oficial": "http://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2002/8265/8265_texto_integral.pdf",
       "url_detalhe": "https://sapl.al.pb.leg.br/norma/8265",
+      "url_lexml": "",
+      "texto_direto": false,
+      "documento_externo": true,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-pb-6860",
+      "titulo": "Lei Complementar nº 7069/2002",
+      "tipo": "Lei Complementar",
+      "numero": "7069",
+      "ano": "2002",
+      "data": "2002-04-12",
+      "ementa": "INSTITUI O SISTEMA ESTADUAL DE VIGILÂNCIA SANITÁRIA DA PARAÍBA - SEVISA-PB, CRIA A AGÊNCIA ESTADUAL DE VIGILÂNCIA SANITÁRIA DA PARAÍBA - AGEVISA, E DÁ OUTRAS PROVIDÊNCIAS.",
+      "assuntos": [
+        "1"
+      ],
+      "url_oficial": "http://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2002/6860/6860_texto_integral.pdf",
+      "url_detalhe": "https://sapl.al.pb.leg.br/norma/6860",
       "url_lexml": "",
       "texto_direto": false,
       "documento_externo": true,
@@ -206096,24 +206778,6 @@
       "fonte_catalogo": "SAPL OpenAPI"
     },
     {
-      "id": "sapl-pb-3758",
-      "titulo": "Lei Complementar nº 4265/1981",
-      "tipo": "Lei Complementar",
-      "numero": "4265",
-      "ano": "1981",
-      "data": "1981-07-15",
-      "ementa": "CRIA O DISTRITO DE RIACHÃO, NO MUNICÍPIO DE ARARUNA, E DÁ OUTRAS PROVIDÊNCIAS.",
-      "assuntos": [
-        "1"
-      ],
-      "url_oficial": "http://sapl.al.pb.leg.br/media/sapl/public/normajuridica/1981/3758/3758_texto_integral.pdf",
-      "url_detalhe": "https://sapl.al.pb.leg.br/norma/3758",
-      "url_lexml": "",
-      "texto_direto": false,
-      "documento_externo": true,
-      "fonte_catalogo": "SAPL OpenAPI"
-    },
-    {
       "id": "sapl-pb-8230",
       "titulo": "Lei Ordinária nº 4265/1981",
       "tipo": "Lei Ordinária",
@@ -206127,6 +206791,24 @@
       ],
       "url_oficial": "http://sapl.al.pb.leg.br/media/sapl/public/normajuridica/1981/8230/8230_texto_integral.pdf",
       "url_detalhe": "https://sapl.al.pb.leg.br/norma/8230",
+      "url_lexml": "",
+      "texto_direto": false,
+      "documento_externo": true,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-pb-3758",
+      "titulo": "Lei Complementar nº 4265/1981",
+      "tipo": "Lei Complementar",
+      "numero": "4265",
+      "ano": "1981",
+      "data": "1981-07-15",
+      "ementa": "CRIA O DISTRITO DE RIACHÃO, NO MUNICÍPIO DE ARARUNA, E DÁ OUTRAS PROVIDÊNCIAS.",
+      "assuntos": [
+        "1"
+      ],
+      "url_oficial": "http://sapl.al.pb.leg.br/media/sapl/public/normajuridica/1981/3758/3758_texto_integral.pdf",
+      "url_detalhe": "https://sapl.al.pb.leg.br/norma/3758",
       "url_lexml": "",
       "texto_direto": false,
       "documento_externo": true,

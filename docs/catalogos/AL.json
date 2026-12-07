@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "catalog_version": "2026.11.30",
-  "updated_at": "2026-11-30T16:53:04Z",
+  "catalog_version": "2026.12.07",
+  "updated_at": "2026-12-07T16:57:13Z",
   "uf": "AL",
   "estado": "Alagoas",
   "lexml_slug": "alagoas",
@@ -9,6 +9,308 @@
   "status": "atualizado",
   "minimum_expected": 100,
   "normas": [
+    {
+      "id": "sapl-al-4168",
+      "titulo": "LEI ORDINARIA nº 10137/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "10137",
+      "ano": "2026",
+      "data": "2026-12-04",
+      "ementa": "DISPÕE SOBRE A DENOMINAÇÃO DA CRECHE DO PROGRAMA CRIA DA CIDADE DE JOAQUIM GOMES E DÁ OUTRAS PROVIDÊNCIAS.",
+      "assuntos": [],
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4168/lei_no_10.137_de_4_de_dezembro_de_2026.pdf",
+      "url_detalhe": "https://sapl.al.al.leg.br/norma/4168",
+      "url_lexml": "",
+      "texto_direto": false,
+      "documento_externo": true,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-al-4167",
+      "titulo": "LEI ORDINARIA nº 10136/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "10136",
+      "ano": "2026",
+      "data": "2026-12-04",
+      "ementa": "DISPÕE SOBRE A CRIAÇÃO DO PROGRAMA ESTADUAL DE PREVENÇÃO AO ABORTO PARA AS MULHERES NO ESTADO DE ALAGOAS.",
+      "assuntos": [
+        "10"
+      ],
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4167/lei_no_10.136_de_4_de_dezembro_de_2026.pdf",
+      "url_detalhe": "https://sapl.al.al.leg.br/norma/4167",
+      "url_lexml": "",
+      "texto_direto": false,
+      "documento_externo": true,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-al-4166",
+      "titulo": "LEI ORDINARIA nº 10135/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "10135",
+      "ano": "2026",
+      "data": "2026-12-04",
+      "ementa": "INSTITUI A POLÍTICA DE INCENTIVO PARA A IMPLANTAÇÃO NO ESTADO DE ALAGOAS DA REDE DE CUIDADOS Á PESSOA PORTADORA DE FIBROMIALGIA, FADIGA CRÔNICA E SÍNDROME COMPLEXA DE DOR REGIONAL E DÁ OUTRAS PROVIDÊNCIAS.",
+      "assuntos": [
+        "10"
+      ],
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4166/lei_no_10.135_de_4_de_dezembro_de_2026.pdf",
+      "url_detalhe": "https://sapl.al.al.leg.br/norma/4166",
+      "url_lexml": "",
+      "texto_direto": false,
+      "documento_externo": true,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-al-4165",
+      "titulo": "LEI ORDINARIA nº 10134/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "10134",
+      "ano": "2026",
+      "data": "2026-12-04",
+      "ementa": "CONSIDERA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO TURÍSTICA E CULTURAL ÁGUAS MANSAS.",
+      "assuntos": [
+        "10"
+      ],
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4165/lei_no_10.134_de_4_de_dezembro_de_2026.pdf",
+      "url_detalhe": "https://sapl.al.al.leg.br/norma/4165",
+      "url_lexml": "",
+      "texto_direto": false,
+      "documento_externo": true,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-al-4164",
+      "titulo": "LEI ORDINARIA nº 10133/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "10133",
+      "ano": "2026",
+      "data": "2026-12-04",
+      "ementa": "CONSIDERA COMO PATRIMÔNIO CULTURAL DE NATUREZA IMATERIAL DO ESTADO DE ALAGOAS A FESTA DE NOSSA SENHORA DO PILAR, PADROEIRA DA CIDADE DO PILAR.",
+      "assuntos": [
+        "10"
+      ],
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4164/lei_no_10.133_de_4_de_dezembro_de_2026.pdf",
+      "url_detalhe": "https://sapl.al.al.leg.br/norma/4164",
+      "url_lexml": "",
+      "texto_direto": false,
+      "documento_externo": true,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-al-4163",
+      "titulo": "LEI ORDINARIA nº 10132/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "10132",
+      "ano": "2026",
+      "data": "2026-12-04",
+      "ementa": "CONSIDERA DE UTILIDADE PÚBLICA ESTADUAL A COOPERATIVA DE TRABALHO NACIONAL DOS BIBLIOTECÁRIOS E PROFISSIONAIS DA INFORMAÇÃO (BIBLIOCOOP).",
+      "assuntos": [
+        "10"
+      ],
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4163/lei_no_10.132_de_4_de_dezembro_de_2026.pdf",
+      "url_detalhe": "https://sapl.al.al.leg.br/norma/4163",
+      "url_lexml": "",
+      "texto_direto": false,
+      "documento_externo": true,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-al-4162",
+      "titulo": "LEI ORDINARIA nº 10131/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "10131",
+      "ano": "2026",
+      "data": "2026-12-04",
+      "ementa": "DISPÕE SOBRE A CRIAÇÃO DO PROGRAMA ESTADUAL ''40+ - REPOSIÇÃO HORMONAL'' PARA PESSOAS A PARTIR DOS 40 ANOS DE IDADE, NO ÂMBITO DO ESTADO DE ALAGOAS, ESTABELECE DIRETRIZES PARA SEU FUNCIONAMENTO E DÁ OUTRAS PROVIDÊNCIAS.",
+      "assuntos": [
+        "10"
+      ],
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4162/lei_no_10.131_de_4_de_dezembro_de_2026.pdf",
+      "url_detalhe": "https://sapl.al.al.leg.br/norma/4162",
+      "url_lexml": "",
+      "texto_direto": false,
+      "documento_externo": true,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-al-4161",
+      "titulo": "LEI ORDINARIA nº 10130/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "10130",
+      "ano": "2026",
+      "data": "2026-12-04",
+      "ementa": "DISPÕE SOBRE A AUTORIZAÇÃO PARA CESSÃO DE USO DE BEM IMÓVEL DO ESTADO DE ALAGOAS AO MOVIMENTO DANDO AS MÃOS - MDM, E DÁ OUTRAS PROVIDÊNCIAS.",
+      "assuntos": [
+        "10"
+      ],
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4161/lei_no_10.030_de_25_de_agosto_de_2026.pdf",
+      "url_detalhe": "https://sapl.al.al.leg.br/norma/4161",
+      "url_lexml": "",
+      "texto_direto": false,
+      "documento_externo": true,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-al-4160",
+      "titulo": "LEI ORDINARIA nº 10129/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "10129",
+      "ano": "2026",
+      "data": "2026-12-04",
+      "ementa": "CONSIDERA DE UTILIDADE PÚBLICA ESTADUAL PARA AGREMIAÇÃO CULTURAL E RECREATIVA BH FOLIA.",
+      "assuntos": [
+        "10"
+      ],
+      "url_oficial": "https://sapl.al.al.leg.br/norma/4160",
+      "url_detalhe": "https://sapl.al.al.leg.br/norma/4160",
+      "url_lexml": "",
+      "texto_direto": true,
+      "documento_externo": false,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-al-4159",
+      "titulo": "LEI ORDINARIA nº 10128/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "10128",
+      "ano": "2026",
+      "data": "2026-12-04",
+      "ementa": "DISPÕE SOBRE A IMPLEMENTAÇÃO DE MEDIDAS DE PROTEÇÃO E SEGURANÇA PARA OS PROFISSIONAIS DO SISTEMA PÚBLICO DE SAÚDE NO ESTADO DE ALAGOAS.",
+      "assuntos": [
+        "10"
+      ],
+      "url_oficial": "https://sapl.al.al.leg.br/norma/4159",
+      "url_detalhe": "https://sapl.al.al.leg.br/norma/4159",
+      "url_lexml": "",
+      "texto_direto": true,
+      "documento_externo": false,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-al-4158",
+      "titulo": "LEI ORDINARIA nº 10127/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "10127",
+      "ano": "2026",
+      "data": "2026-12-04",
+      "ementa": "DISPÕE SOBRE A OBRIGATORIEDADE DE APRESENTAÇÃO E ATUALIZAÇÃO PERIÓDICA DE CERTIDÕES DE ANTECEDENTES CRIMINAIS POR PARTE DE COLABORADORES DE INSTITUIÇÕES PÚBLICAS OU PRIVADAS QUE DESENVOLVEM ATIVIDADES COM CRIANÇAS E ADOLESCENTES, NO ÂMBITO DO ESTADO DE ALAGOAS, E DÁ OUTRAS PROVIDÊNCIAS.",
+      "assuntos": [
+        "10"
+      ],
+      "url_oficial": "https://sapl.al.al.leg.br/norma/4158",
+      "url_detalhe": "https://sapl.al.al.leg.br/norma/4158",
+      "url_lexml": "",
+      "texto_direto": true,
+      "documento_externo": false,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-al-4157",
+      "titulo": "LEI ORDINARIA nº 10126/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "10126",
+      "ano": "2026",
+      "data": "2026-12-04",
+      "ementa": "DISPÕE SOBRE A DOAÇÃO DE UMA UNIDADE MÓVEL CASTRAMÓVEL, DO GOVERNO ESTADUAL AOS MUNICÍPIOS DO ESTADO DE ALAGOAS COM MAIS DE 50 MIL HABITANTES: MACEIÓ, ARAPIRACA, RIO LARGO, PALMEIRA DOS ÍNDIOS, UNIÃO DOA PALMARES, PENEDO, SÃO MIGUEL DOS CAMPOS, CAMPO ALEGRE, CORURIPE, MARECHAL DEODORO E DELMIRO GOUVEIA.",
+      "assuntos": [
+        "10"
+      ],
+      "url_oficial": "https://sapl.al.al.leg.br/norma/4157",
+      "url_detalhe": "https://sapl.al.al.leg.br/norma/4157",
+      "url_lexml": "",
+      "texto_direto": true,
+      "documento_externo": false,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-al-4156",
+      "titulo": "LEI ORDINARIA nº 10125/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "10125",
+      "ano": "2026",
+      "data": "2026-12-04",
+      "ementa": "CONSIDERA DE UTILIDADE PÚBLICA ESTADUAL A ASSOCIAÇÃO COMUNITÁRIA DOS MORADORES E PRODUTORES DO POVOADO RETIRO - ACMPPR, DA CIDADE DE PORTO REAL DO COLÉGIO.",
+      "assuntos": [],
+      "url_oficial": "https://sapl.al.al.leg.br/norma/4156",
+      "url_detalhe": "https://sapl.al.al.leg.br/norma/4156",
+      "url_lexml": "",
+      "texto_direto": true,
+      "documento_externo": false,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-al-4155",
+      "titulo": "LEI ORDINARIA nº 10124/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "10124",
+      "ano": "2026",
+      "data": "2026-12-04",
+      "ementa": "INSTITUI CAMPANHA PERMANENTE DE CONSCIENTIZAÇÃO E COMBATE AO CAPACITISMO NO ESTADO DE ALAGOAS E DÁ OUTRAS PROVIDÊNCIAS.",
+      "assuntos": [
+        "10"
+      ],
+      "url_oficial": "https://sapl.al.al.leg.br/norma/4155",
+      "url_detalhe": "https://sapl.al.al.leg.br/norma/4155",
+      "url_lexml": "",
+      "texto_direto": true,
+      "documento_externo": false,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-al-4154",
+      "titulo": "LEI ORDINARIA nº 10123/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "10123",
+      "ano": "2026",
+      "data": "2026-12-04",
+      "ementa": "CONSIDERA DE UTILIDADE PÚBLICA ESTADUAL A ASSOCIAÇÃO DE DESENVOLVIMENTO COMUNITÁRIO DO POVOADO BEZERRA, SITUADA NO MUNICÍPIO DE MAJOR IZIDORO, ESTADO DE ALAGOAS.",
+      "assuntos": [
+        "10"
+      ],
+      "url_oficial": "https://sapl.al.al.leg.br/norma/4154",
+      "url_detalhe": "https://sapl.al.al.leg.br/norma/4154",
+      "url_lexml": "",
+      "texto_direto": true,
+      "documento_externo": false,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-al-4153",
+      "titulo": "LEI ORDINARIA nº 10122/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "10122",
+      "ano": "2026",
+      "data": "2026-12-01",
+      "ementa": "AUTORIZA O PODER EXECUTIVO A PROMOVER A ALIENAÇÃO DE BENS PÚBLICOS DOMINICAIS A PARTICULAR, EM DECORRÊNCIA DA CONCESSÃO DE INCENTIVOS LOCACIONAIS DO PROGRAMA DE DESENVOLVIMENTO INTEGRADO DO ESTADO DE ALAGOAS- PRODESIN, E DÁ OUTRAS PROVIDÊNCIAS",
+      "assuntos": [
+        "10"
+      ],
+      "url_oficial": "http://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4153/lei_no_10.122_de_1o_de_dezembro_de_2026.pdf",
+      "url_detalhe": "https://sapl.al.al.leg.br/norma/4153",
+      "url_lexml": "",
+      "texto_direto": false,
+      "documento_externo": true,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
+    {
+      "id": "sapl-al-4151",
+      "titulo": "LEI ORDINARIA nº 10121/2026",
+      "tipo": "Lei Ordinária",
+      "numero": "10121",
+      "ano": "2026",
+      "data": "2026-11-26",
+      "ementa": "AUTORIZA O ESTADO DE ALAGOAS A PROMOVER A DOAÇÃO NÃO ONEROSA DE BEM IMÓVEL AO MUNICÍPIO DE BATALHA, ALAGOAS, PARA FINS DE INTERESSE PÚBLICO, COM FOCO NO DESENVOLVIMENTO CULTURAL, E DÁ OUTRAS PROVIDÊNCIAS.",
+      "assuntos": [
+        "10"
+      ],
+      "url_oficial": "https://sapl.al.al.leg.br/norma/4151",
+      "url_detalhe": "https://sapl.al.al.leg.br/norma/4151",
+      "url_lexml": "",
+      "texto_direto": true,
+      "documento_externo": false,
+      "fonte_catalogo": "SAPL OpenAPI"
+    },
     {
       "id": "sapl-al-4148",
       "titulo": "LEI ORDINARIA nº 10120/2026",
